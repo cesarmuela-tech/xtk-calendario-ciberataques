@@ -1052,6 +1052,252 @@
             "Contacto",
             "Compras"
           ]
+        },
+        {
+          "org": "Robo de datos de facturación de clientes de LabsMobile",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/labsmobile-2026-12-22/",
+          "summary": "LabsMobile · riesgo alto. DNI, dirección y facturas. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de autoescuelas, alumnos y profesores en AEOL Service",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/aeol-2026-12-22/",
+          "summary": "AEOL Service · riesgo alto. DNI de alumnos y profesores. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a los sistemas de la tienda de camping Muchocamping",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/muchocamping-2026-12-22/",
+          "summary": "Muchocamping · riesgo alto. NIF, dirección y compras. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a los datos de clientes de la tienda de música Muziker",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/muziker-2026-12-22/",
+          "summary": "Muziker · riesgo alto. Contacto, pedidos y posible IBAN. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de asegurados de Occident",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/occident-2026-12-22/",
+          "summary": "Occident · riesgo medio. Nombre y tipo de póliza. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Intrusión en un servidor de wecity con datos de sus inversores",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "IINTRUSIÓN",
+          "url": "https://brechas.es/brecha/wecity-2026-12-22/",
+          "summary": "wecity · riesgo alto. Posible DNI y cuenta bancaria. Aviso del 22 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a los datos de reservas de clientes de Grupo Apartamentos 3000",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/apartamentos3000-2026-12-22/",
+          "summary": "Grupo Apartamentos 3000 · riesgo medio. Contacto, nacimiento y reservas. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a la base de datos de clientes de la tienda de muebles Procomobel",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/procomobel-2026-12-22/",
+          "summary": "Procomobel · riesgo alto. Contacto, pedidos y contraseñas. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "weekday": "Miércoles",
+      "cases": [
+        {
+          "org": "Ataque informático a los servicios de la Universitat Politècnica de València",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AATAQUE",
+          "url": "https://brechas.es/brecha/upv-2026-12-22/",
+          "summary": "Universitat Politècnica de València · riesgo alto. Posibles contraseñas de acceso. Aviso del 22 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos personales de clientes de los gimnasios GOfit",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/gofit-2026-12-22/",
+          "summary": "GOfit · riesgo alto. DNI, domicilio y contacto. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso no autorizado a sistemas internos de Cajamar",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/cajamar-2026-12-22/",
+          "summary": "Cajamar · riesgo medio. Datos personales sin detallar. Aviso del 22 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Incidente en la web de gestión de envíos de NACEX",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "IINCIDENTE",
+          "url": "https://brechas.es/brecha/nacex-2026-12-22/",
+          "summary": "NACEX · riesgo alto. DNI, dirección y contacto. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de clientes de Mapfre con claves de corredurías",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/mapfre-2026-12-22/",
+          "summary": "Mapfre · riesgo alto. DNI, pólizas y cuenta bancaria. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/bricodepot-2026-12-21/",
+          "summary": "Brico Dépôt · riesgo alto. Pedidos y posible DNI. Aviso del 21 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Datos de clientes de Port Hotels afectados por un incidente en un proveedor",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "DDATOS",
+          "url": "https://brechas.es/brecha/porthotels-2026-12-16/",
+          "summary": "Port Hotels · riesgo medio. Nombre y datos de la reserva. Aviso del 16 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Extracción de datos de clientes de Aena Parking tras un ataque a Aena",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "EEXTRACCIÓN",
+          "url": "https://brechas.es/brecha/aena-2026-12-16/",
+          "summary": "Aena · riesgo medio. Contacto y matrícula. Aviso del 16 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso no autorizado a datos de usuarios de Milanuncios",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/milanuncios-2026-12-16/",
+          "summary": "Milanuncios · riesgo medio. Correo y ubicación o dirección. Aviso del 16 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a credenciales de la plataforma en la nube de IONOS",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/ionos-2026-12-07/",
+          "summary": "IONOS · riesgo alto. Credenciales y configuración. Aviso del 7 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Incidente de seguridad con posibles datos de clientes de Vincci Hoteles",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "IINCIDENTE",
+          "url": "https://brechas.es/brecha/vincci-2026-12-01/",
+          "summary": "Vincci Hoteles · riesgo medio. Datos de reservas y estancias. Aviso del 1 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Datos de clientes de la antigua tienda online de Cecotec",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "DDATOS",
+          "url": "https://brechas.es/brecha/cecotec-2026-03-18/",
+          "summary": "Cecotec · riesgo alto. DNI, teléfono y dirección. Aviso del 18 de marzo de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
