@@ -76,7 +76,7 @@ function decodeXml(str) {
 
 function extractTag(block, tag) {
   const match = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, "i"));
-  return match ? decodeXml(match) : "";
+  return match ? decodeXml(match[1]) : "";
 }
 
 function parseMcpResponseText(rawText) {
@@ -333,9 +333,9 @@ async function main() {
     const match = String(rawDate).match(/^(\d{4})-(\d{2})-(\d{2})/);
     if (!match) continue;
 
-    const y = Number(match);
-    const m = Number(match);
-    const dayNum = Number(match);
+    const y = Number(match[1]);
+    const m = Number(match[2]);
+    const dayNum = Number(match[3]);
     if (y !== YEAR || m !== MONTH || dayNum < 1 || dayNum > 31) continue;
 
     const orgName = (item.company || item.organization || item.empresa || item.name || "").trim();
