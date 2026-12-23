@@ -327,7 +327,8 @@
             "DNI",
             "Teléfono",
             "Historia clínica"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet"
         }
       ]
     },
@@ -346,7 +347,7 @@
             "Caducidad",
             "CVV"
           ],
-          "xatakaUrl": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos ,https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos"
+          "xatakaUrl": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana"
         },
         {
           "org": "Renfe",
@@ -359,7 +360,7 @@
             "Más Renfe",
             "Hash"
           ],
-          "xatakaUrl": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos ,https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos"
+          "xatakaUrl": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes"
         },
         {
           "org": "Douglas",
@@ -391,7 +392,8 @@
           "tags": [
             "Nombre",
             "Correo"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios"
         }
       ]
     },
@@ -546,7 +548,8 @@
           "tags": [
             "NIF",
             "Nombre y apellidos"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif"
         },
         {
           "org": "Grifols",
@@ -608,7 +611,8 @@
             "Dirección",
             "Teléfono",
             "Email"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes"
         },
         {
           "org": "Chollometro",
@@ -619,7 +623,8 @@
           "tags": [
             "Usuarios",
             "Hashes"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes"
         },
         {
           "org": "Ibercaja",
@@ -691,7 +696,8 @@
           "tags": [
             "Sistemas TI",
             "Sin fuga detectada"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado"
         },
         {
           "org": "Ayto. de El Ejido",
@@ -856,7 +862,8 @@
           "tags": [
             "miDGT",
             "Sede electrónica"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan"
         },
         {
           "org": "Diputación de Badajoz",
@@ -877,7 +884,8 @@
           "tags": [
             "Proveedor externo",
             "Datos personales"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques"
         },
         {
           "org": "Brico Dépôt",
