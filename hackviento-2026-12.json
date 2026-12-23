@@ -278,7 +278,8 @@
           "tags": [
             "Aficionados",
             "Contacto"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer"
         },
         {
           "org": "Ryanair",
@@ -1303,6 +1304,90 @@
           "initials": "DDATOS",
           "url": "https://brechas.es/brecha/cecotec-2026-03-18/",
           "summary": "Cecotec · riesgo alto. DNI, teléfono y dirección. Aviso del 18 de marzo de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Descarga de informes con datos de clientes del seguro de viaje Heymondo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/heymondo-2026-12-23/",
+          "summary": "Heymondo · riesgo alto. DNI o pasaporte y correo. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de clientes de Endesa en su proveedor de firma digital",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/endesa-2026-12-23/",
+          "summary": "Endesa · riesgo alto. DNI y contacto. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Descarga de un listado de clientes de la tienda en línea de Druni",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/druni-2026-12-23/",
+          "summary": "Druni · riesgo alto. DNI, dirección y contacto. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de pedidos de clientes de los colchones Emma a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/emma-2026-12-23/",
+          "summary": "Emma · riesgo medio. Contacto y pedidos. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Intrusión en un servidor de gestión de la Universidad Camilo José Cela",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "IINTRUSIÓN",
+          "url": "https://brechas.es/brecha/ucjc-2026-12-23/",
+          "summary": "Universidad Camilo José Cela · riesgo alto. DNI, expediente y claves. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Incidente de seguridad en las aplicaciones de la Universidad Carlos III",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "IINCIDENTE",
+          "url": "https://brechas.es/brecha/uc3m-2026-12-23/",
+          "summary": "Universidad Carlos III de Madrid · riesgo medio. Acceso a datos sin confirmar. Aviso del 23 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de clientes de ASOS tras una notificación falsa en su app",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/asos-2026-10-06/",
+          "summary": "ASOS · riesgo medio. Nombre y contacto. Aviso del 6 de octubre de 2026.",
           "tags": [
             "Registro brechas.es"
           ]
