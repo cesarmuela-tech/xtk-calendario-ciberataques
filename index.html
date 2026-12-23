@@ -1388,7 +1388,7 @@ window.addEventListener("message", function(e) {
    * consultando brechas.es). Si está vacío o falla la red/CORS, el calendario renderiza al instante
    * el snapshot verificado incluido debajo sin romper la experiencia en portada o artículos.
    */
-  const FEED_JSON_URL = new URLSearchParams(window.location.search).get("feed") || "";
+  const FEED_JSON_URL = new URLSearchParams(window.location.search).get("feed") || "./hackviento-2026-12.json";
 
   // Snapshot real de diciembre de 2026 (casos documentados del 1 al 22 de diciembre; 23-31 pendientes de abrir)
   const FALLBACK_CALENDAR_DATA = {
