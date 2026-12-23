@@ -1382,14 +1382,14 @@
     return "Registrado";
   }
 
-  function resolveXatakaUrl(c) {
-    const normOrg = normalizeText(c.org);
-    const manual = state.manualLinks.find(
-      m => m.normKey === normOrg || normOrg.includes(m.normKey) || m.normKey.includes(normOrg)
-    );
-    if (manual) return manual.url;
-    return c.xatakaUrl || "";
-  }
+function resolveXatakaUrl(c) {
+  const normOrg = normalizeText(c.org);
+  const manual = state.manualLinks.find(
+    m => m.normKey === normOrg || normOrg.includes(m.normKey) || m.normKey.includes(normOrg)
+  );
+  const rawUrl = manual ? manual.url : (c.xatakaUrl || "");
+  return String(rawUrl).split(",")[0].trim();
+}
 
   function filterCase(c) {
     const matchesStatus = state.statusFilter === "all" || c.status === state.statusFilter;
