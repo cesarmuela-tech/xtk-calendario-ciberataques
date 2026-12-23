@@ -1681,10 +1681,15 @@ window.addEventListener("message", function(e) {
     return haystack.includes(q);
   }
 
+  let lastSentHeight = 0;
+
   function notifyParentHeight() {
     try {
-      const height = document.documentElement.scrollHeight;
-      window.parent.postMessage({ type: "xtk-hackviento-resize", height: height }, "*");
+      const height = Math.ceil(appEl.getBoundingClientRect().height);
+      if (height > 0 && Math.abs(height - lastSentHeight) > 1) {
+        lastSentHeight = height;
+        window.parent.postMessage({ type: "xtk-hackviento-resize", height: height }, "*");
+      }
     } catch (_) {
       // Ignorar si no está embebido
     }
