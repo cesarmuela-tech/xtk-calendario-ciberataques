@@ -1,5 +1,5 @@
 {
-  "updatedAt": "22 dic 2026",
+  "updatedAt": "23 dic 2026",
   "year": 2026,
   "month": 12,
   "days": [
@@ -13,7 +13,10 @@
           "color": "#0284c7",
           "initials": "SA",
           "summary": "Incidente de seguridad notificado con exposición de datos identificativos y de contacto.",
-          "tags": ["Contacto", "Clientes"]
+          "tags": [
+            "Contacto",
+            "Clientes"
+          ]
         },
         {
           "org": "Dingus",
@@ -21,7 +24,10 @@
           "color": "#0d9488",
           "initials": "DI",
           "summary": "Acceso no autorizado a plataforma tecnológica hotelera con afectación a reservas.",
-          "tags": ["Reservas", "Turismo"]
+          "tags": [
+            "Reservas",
+            "Turismo"
+          ]
         },
         {
           "org": "pCloud",
@@ -30,7 +36,10 @@
           "color": "#2563eb",
           "initials": "pC",
           "summary": "Exposición reportada de credenciales y metadatos de cuentas de almacenamiento.",
-          "tags": ["Correo", "Cuentas"]
+          "tags": [
+            "Correo",
+            "Cuentas"
+          ]
         },
         {
           "org": "Vincci Hoteles",
@@ -38,7 +47,10 @@
           "color": "#1e293b",
           "initials": "VH",
           "summary": "Incidente en sistemas de gestión de reservas y datos de contacto de huéspedes.",
-          "tags": ["Nombre", "Reserva"]
+          "tags": [
+            "Nombre",
+            "Reserva"
+          ]
         }
       ]
     },
@@ -52,7 +64,10 @@
           "color": "#334155",
           "initials": "CR",
           "summary": "Incidente reclamado sobre registros vinculados a la red universitaria española.",
-          "tags": ["Académico", "Contacto"]
+          "tags": [
+            "Académico",
+            "Contacto"
+          ]
         }
       ]
     },
@@ -66,7 +81,10 @@
           "color": "#1d4ed8",
           "initials": "PP",
           "summary": "Aviso inicial en investigación sobre accesos no autorizados a pasarela de procesamiento.",
-          "tags": ["Pagos", "En análisis"]
+          "tags": [
+            "Pagos",
+            "En análisis"
+          ]
         }
       ]
     },
@@ -80,7 +98,10 @@
           "color": "#ea580c",
           "initials": "NA",
           "summary": "Comunicación de incidente de seguridad con potencial exposición de datos de suministro y contacto.",
-          "tags": ["Suministro", "DNI"]
+          "tags": [
+            "Suministro",
+            "DNI"
+          ]
         },
         {
           "org": "Vox",
@@ -88,7 +109,10 @@
           "color": "#16a34a",
           "initials": "VX",
           "summary": "Filtración reclamada de registros de afiliados y simpatizantes.",
-          "tags": ["Contacto", "Afiliación"]
+          "tags": [
+            "Contacto",
+            "Afiliación"
+          ]
         },
         {
           "org": "Diócesis de Bilbao",
@@ -96,7 +120,9 @@
           "color": "#475569",
           "initials": "DB",
           "summary": "Incidente de seguridad notificado en ficheros administrativos diocesanos.",
-          "tags": ["Administrativo"]
+          "tags": [
+            "Administrativo"
+          ]
         }
       ]
     },
@@ -110,7 +136,11 @@
           "color": "#dc2626",
           "initials": "MM",
           "summary": "Exposición de datos asociados a pedidos y perfiles de clientes.",
-          "tags": ["Nombre", "Pedidos", "Contacto"]
+          "tags": [
+            "Nombre",
+            "Pedidos",
+            "Contacto"
+          ]
         }
       ]
     },
@@ -125,7 +155,10 @@
           "color": "#be123c",
           "initials": "LG",
           "summary": "Incidente corporativo internacional con exposición de documentación técnica y contactos.",
-          "tags": ["Corporativo", "INT"]
+          "tags": [
+            "Corporativo",
+            "INT"
+          ]
         }
       ]
     },
@@ -139,7 +172,10 @@
           "color": "#16a34a",
           "initials": "MA",
           "summary": "Exposición de correos electrónicos y direcciones de envío de usuarios.",
-          "tags": ["Correo", "Dirección de envío"]
+          "tags": [
+            "Correo",
+            "Dirección de envío"
+          ]
         },
         {
           "org": "Endesa",
@@ -147,7 +183,10 @@
           "color": "#2563eb",
           "initials": "EN",
           "summary": "Actor ShinyHunters reclama la sustracción de 20 millones de registros comerciales.",
-          "tags": ["20 M reclamados", "Contratos"]
+          "tags": [
+            "20 M reclamados",
+            "Contratos"
+          ]
         },
         {
           "org": "IONOS",
@@ -156,7 +195,10 @@
           "color": "#1e3a8a",
           "initials": "IO",
           "summary": "Exposición de credenciales y parámetros de configuración en la nube.",
-          "tags": ["Credenciales", "Cloud"]
+          "tags": [
+            "Credenciales",
+            "Cloud"
+          ]
         }
       ]
     },
@@ -170,7 +212,10 @@
           "color": "#0f3d6e",
           "initials": "IB",
           "summary": "Acceso no autorizado (7–8 dic): exposición de datos identificativos y reservas de clientes.",
-          "tags": ["Datos cliente", "Reservas"]
+          "tags": [
+            "Datos cliente",
+            "Reservas"
+          ]
         }
       ]
     },
@@ -184,7 +229,10 @@
           "color": "#15803d",
           "initials": "JA",
           "summary": "Ataque de ransomware MedusaLocker reclamado contra sistemas autonómicos.",
-          "tags": ["Ransomware", "Administración"]
+          "tags": [
+            "Ransomware",
+            "Administración"
+          ]
         }
       ]
     },
@@ -199,7 +247,11 @@
           "color": "#57534e",
           "initials": "NE",
           "summary": "Ciberataque con afectación a datos de empleados, consumidores y socios comerciales.",
-          "tags": ["Empleados", "Consumidores", "INT"]
+          "tags": [
+            "Empleados",
+            "Consumidores",
+            "INT"
+          ]
         }
       ]
     },
@@ -213,7 +265,9 @@
           "color": "#eab308",
           "initials": "ON",
           "summary": "Ciberataque detectado; los procesos de donación y trasplantes permanecieron activos.",
-          "tags": ["Sanidad pública"]
+          "tags": [
+            "Sanidad pública"
+          ]
         },
         {
           "org": "LaLiga",
@@ -221,7 +275,10 @@
           "color": "#ef4444",
           "initials": "LL",
           "summary": "Acceso ilegítimo a plataforma tecnológica de servicios a aficionados (afecta también al Real Valladolid).",
-          "tags": ["Aficionados", "Contacto"]
+          "tags": [
+            "Aficionados",
+            "Contacto"
+          ]
         },
         {
           "org": "Ryanair",
@@ -230,7 +287,10 @@
           "color": "#1d4ed8",
           "initials": "RY",
           "summary": "Afectación estimada a 500.000 pasajeros: datos de contacto y código localizador de vuelo.",
-          "tags": ["500.000 pasajeros", "Localizador"]
+          "tags": [
+            "500.000 pasajeros",
+            "Localizador"
+          ]
         }
       ]
     },
@@ -244,7 +304,12 @@
           "color": "#0284c7",
           "initials": "SE",
           "summary": "Filtración por vulnerabilidad en proveedor externo: nombre, dirección postal, teléfono y email de clientes.",
-          "tags": ["Nombre", "Dirección", "Teléfono", "Email"]
+          "tags": [
+            "Nombre",
+            "Dirección",
+            "Teléfono",
+            "Email"
+          ]
         }
       ]
     },
@@ -258,7 +323,11 @@
           "color": "#1e40af",
           "initials": "HM",
           "summary": "Filtración de especial sensibilidad: DNI, teléfono de contacto y datos de historia clínica.",
-          "tags": ["DNI", "Teléfono", "Historia clínica"]
+          "tags": [
+            "DNI",
+            "Teléfono",
+            "Historia clínica"
+          ]
         }
       ]
     },
@@ -272,7 +341,11 @@
           "color": "#ea580c",
           "initials": "RS",
           "summary": "Incidente en entorno de pagos: hasta 500.000 tarjetas afectadas (número, caducidad y CVV).",
-          "tags": ["Tarjetas", "Caducidad", "CVV"]
+          "tags": [
+            "Tarjetas",
+            "Caducidad",
+            "CVV"
+          ]
         },
         {
           "org": "Renfe",
@@ -280,7 +353,11 @@
           "color": "#7e22ce",
           "initials": "RF",
           "summary": "Robo confirmado de correo electrónico, teléfono, tarjeta Más Renfe y clave con hash.",
-          "tags": ["Correo", "Más Renfe", "Hash"]
+          "tags": [
+            "Correo",
+            "Más Renfe",
+            "Hash"
+          ]
         },
         {
           "org": "Douglas",
@@ -288,7 +365,10 @@
           "color": "#0f766e",
           "initials": "DG",
           "summary": "Acceso a perfiles de cliente e información de contacto asociada.",
-          "tags": ["Perfil cliente", "Contacto"]
+          "tags": [
+            "Perfil cliente",
+            "Contacto"
+          ]
         },
         {
           "org": "Emasesa",
@@ -296,7 +376,9 @@
           "color": "#0369a1",
           "initials": "EM",
           "summary": "Envío de correo electrónico masivo dejando 787 direcciones visibles en copia abierta.",
-          "tags": ["787 correos expuestos"]
+          "tags": [
+            "787 correos expuestos"
+          ]
         },
         {
           "org": "iLovePDF",
@@ -304,7 +386,10 @@
           "color": "#dc2626",
           "initials": "iL",
           "summary": "Exposición de nombre y dirección de correo electrónico de usuarios registrados.",
-          "tags": ["Nombre", "Correo"]
+          "tags": [
+            "Nombre",
+            "Correo"
+          ]
         }
       ]
     },
@@ -318,7 +403,9 @@
           "color": "#0f172a",
           "initials": "NK",
           "summary": "Ciberataque dirigido a la filial tecnológica de medios de pago.",
-          "tags": ["Plataforma de pagos"]
+          "tags": [
+            "Plataforma de pagos"
+          ]
         },
         {
           "org": "Santander",
@@ -326,7 +413,9 @@
           "color": "#dc2626",
           "initials": "SA",
           "summary": "Lote de 270.000 registros de usuarios puesto a la venta en foros subterráneos.",
-          "tags": ["270.000 registros"]
+          "tags": [
+            "270.000 registros"
+          ]
         },
         {
           "org": "JYSK",
@@ -335,7 +424,10 @@
           "color": "#1d4ed8",
           "initials": "JY",
           "summary": "Exposición de datos de contacto y facturas correspondientes a clientes de empresa.",
-          "tags": ["Facturas B2B", "Contacto"]
+          "tags": [
+            "Facturas B2B",
+            "Contacto"
+          ]
         },
         {
           "org": "ATIB (Illes Balears)",
@@ -343,7 +435,10 @@
           "color": "#059669",
           "initials": "AT",
           "summary": "Acceso no autorizado a bases de datos tributarias autonómicas (registros sin detallar).",
-          "tags": ["Administración", "Tributos"]
+          "tags": [
+            "Administración",
+            "Tributos"
+          ]
         },
         {
           "org": "FL Studio",
@@ -352,7 +447,10 @@
           "color": "#ea580c",
           "initials": "FL",
           "summary": "Vulnerabilidad RCE en paquetes .flp/.zip corregida en versión 2026.2; sin fuga de datos confirmada.",
-          "tags": ["Parche 2026.2", "Sin fuga"]
+          "tags": [
+            "Parche 2026.2",
+            "Sin fuga"
+          ]
         }
       ]
     },
@@ -366,7 +464,11 @@
           "color": "#65a30d",
           "initials": "AE",
           "summary": "Acceso no autorizado a repositorios y datos de Aena Parking (contacto y matrícula).",
-          "tags": ["Matrícula", "Contacto", "Parking"]
+          "tags": [
+            "Matrícula",
+            "Contacto",
+            "Parking"
+          ]
         },
         {
           "org": "Atida Mifarma",
@@ -374,7 +476,11 @@
           "color": "#0d9488",
           "initials": "AM",
           "summary": "Exposición de nombre, dirección de correo electrónico y teléfono de clientes.",
-          "tags": ["Nombre", "Correo", "Teléfono"]
+          "tags": [
+            "Nombre",
+            "Correo",
+            "Teléfono"
+          ]
         },
         {
           "org": "Booking.com",
@@ -383,7 +489,10 @@
           "color": "#1e3a8a",
           "initials": "BK",
           "summary": "Incidente con afectación a copias de documento de identidad y verificación facial (selfi).",
-          "tags": ["Documento identidad", "Selfi"]
+          "tags": [
+            "Documento identidad",
+            "Selfi"
+          ]
         },
         {
           "org": "Finect",
@@ -391,7 +500,10 @@
           "color": "#2563eb",
           "initials": "FN",
           "summary": "Exposición de datos de contacto y perfil financiero de usuarios.",
-          "tags": ["Contacto", "Perfil financiero"]
+          "tags": [
+            "Contacto",
+            "Perfil financiero"
+          ]
         },
         {
           "org": "Hostelworld",
@@ -400,7 +512,10 @@
           "color": "#f97316",
           "initials": "HW",
           "summary": "Datos de reservas comprometidos: nombre, correo, teléfono, fechas y alojamiento.",
-          "tags": ["Reservas", "Contacto"]
+          "tags": [
+            "Reservas",
+            "Contacto"
+          ]
         },
         {
           "org": "Port Hotels",
@@ -408,7 +523,10 @@
           "color": "#334155",
           "initials": "PH",
           "summary": "Exposición de nombre completo y detalles de reserva hotelera.",
-          "tags": ["Nombre", "Reserva"]
+          "tags": [
+            "Nombre",
+            "Reserva"
+          ]
         }
       ]
     },
@@ -423,7 +541,10 @@
           "initials": "AE",
           "url": "https://brechas.es/",
           "summary": "Consultas masivas no autorizadas en formulario del modelo 289 (devolvía nombre y apellidos a partir del NIF).",
-          "tags": ["NIF", "Nombre y apellidos"]
+          "tags": [
+            "NIF",
+            "Nombre y apellidos"
+          ]
         },
         {
           "org": "Grifols",
@@ -431,7 +552,9 @@
           "color": "#0284c7",
           "initials": "GR",
           "summary": "Incidente de seguridad contenido con exposición limitada de información.",
-          "tags": ["Exposición limitada"]
+          "tags": [
+            "Exposición limitada"
+          ]
         },
         {
           "org": "Hoteles RH",
@@ -439,7 +562,11 @@
           "color": "#475569",
           "initials": "RH",
           "summary": "Filtración de nombre, correo electrónico y datos de reserva.",
-          "tags": ["Nombre", "Correo", "Reserva"]
+          "tags": [
+            "Nombre",
+            "Correo",
+            "Reserva"
+          ]
         },
         {
           "org": "Todos Tus Libros",
@@ -447,7 +574,10 @@
           "color": "#15803d",
           "initials": "TL",
           "summary": "Acceso a datos de contacto, NIF y contraseñas almacenadas de forma cifrada.",
-          "tags": ["NIF", "Contraseña cifrada"]
+          "tags": [
+            "NIF",
+            "Contraseña cifrada"
+          ]
         }
       ]
     },
@@ -461,7 +591,10 @@
           "color": "#1e293b",
           "initials": "MI",
           "summary": "Actividad maliciosa reportada sobre entorno de red SARA y cuentas de correo.",
-          "tags": ["Red SARA", "Correo"]
+          "tags": [
+            "Red SARA",
+            "Correo"
+          ]
         },
         {
           "org": "GLS",
@@ -469,7 +602,11 @@
           "color": "#1d4ed8",
           "initials": "GL",
           "summary": "Acceso a extranet: exposición de nombre, dirección de entrega, email y teléfono.",
-          "tags": ["Dirección", "Teléfono", "Email"]
+          "tags": [
+            "Dirección",
+            "Teléfono",
+            "Email"
+          ]
         },
         {
           "org": "Chollometro",
@@ -477,7 +614,10 @@
           "color": "#ea580c",
           "initials": "CH",
           "summary": "Filtración de nombres de usuario, correos electrónicos y hashes de contraseña.",
-          "tags": ["Usuarios", "Hashes"]
+          "tags": [
+            "Usuarios",
+            "Hashes"
+          ]
         },
         {
           "org": "Ibercaja",
@@ -485,7 +625,9 @@
           "color": "#0369a1",
           "initials": "IC",
           "summary": "Ataque de ransomware reclamado sobre una plataforma gestionada por proveedor externo.",
-          "tags": ["Proveedor externo"]
+          "tags": [
+            "Proveedor externo"
+          ]
         },
         {
           "org": "Aquaservice",
@@ -493,7 +635,10 @@
           "color": "#0284c7",
           "initials": "AQ",
           "summary": "Exposición de nombre, apellidos y número de DNI de clientes.",
-          "tags": ["Nombre", "DNI"]
+          "tags": [
+            "Nombre",
+            "DNI"
+          ]
         },
         {
           "org": "Forus",
@@ -501,7 +646,11 @@
           "color": "#0d9488",
           "initials": "FO",
           "summary": "Brecha en cadena de centros deportivos: nombre, correo, DNI e IBAN de abonados.",
-          "tags": ["DNI", "IBAN", "Correo"]
+          "tags": [
+            "DNI",
+            "IBAN",
+            "Correo"
+          ]
         },
         {
           "org": "ICP Logística",
@@ -509,7 +658,9 @@
           "color": "#4f46e5",
           "initials": "IC",
           "summary": "Grupo TheGentlemen reclama la exfiltración de 700 GB de documentación.",
-          "tags": ["700 GB reclamados"]
+          "tags": [
+            "700 GB reclamados"
+          ]
         },
         {
           "org": "Native Instruments",
@@ -518,7 +669,10 @@
           "color": "#18181b",
           "initials": "NI",
           "summary": "Aviso remitido el 18 dic: exposición de nombre, dirección, email y números de serie.",
-          "tags": ["Email", "Números de serie"]
+          "tags": [
+            "Email",
+            "Números de serie"
+          ]
         }
       ]
     },
@@ -532,7 +686,10 @@
           "color": "#dc2626",
           "initials": "RE",
           "summary": "Acceso externo no autorizado contenido; la investigación inicial descarta extracción de datos personales.",
-          "tags": ["Sistemas TI", "Sin fuga detectada"]
+          "tags": [
+            "Sistemas TI",
+            "Sin fuga detectada"
+          ]
         },
         {
           "org": "Ayto. de El Ejido",
@@ -540,7 +697,10 @@
           "color": "#0284c7",
           "initials": "EE",
           "summary": "Posible acceso no autorizado a datos de la plantilla municipal (DNI y datos laborales).",
-          "tags": ["DNI", "Datos laborales"]
+          "tags": [
+            "DNI",
+            "Datos laborales"
+          ]
         },
         {
           "org": "That's English!",
@@ -548,7 +708,10 @@
           "color": "#16a34a",
           "initials": "TE",
           "summary": "Compromiso de cuenta en Mailchimp utilizada para el envío de correos con ofertas falsas.",
-          "tags": ["Mailchimp", "Phishing"]
+          "tags": [
+            "Mailchimp",
+            "Phishing"
+          ]
         },
         {
           "org": "TRESC",
@@ -556,7 +719,9 @@
           "color": "#be123c",
           "initials": "TR",
           "summary": "Sustracción de credenciales de base de datos sin acceso confirmado a los registros.",
-          "tags": ["Claves BD"]
+          "tags": [
+            "Claves BD"
+          ]
         },
         {
           "org": "AEMET",
@@ -564,7 +729,9 @@
           "color": "#0369a1",
           "initials": "AE",
           "summary": "Reporte de analista sobre intrusión automatizada; pendiente de confirmación oficial.",
-          "tags": ["Sin confirmar"]
+          "tags": [
+            "Sin confirmar"
+          ]
         },
         {
           "org": "Abanca",
@@ -572,7 +739,9 @@
           "color": "#1d4ed8",
           "initials": "AB",
           "summary": "Reporte de analista sobre intento de intrusión; sin confirmación de brecha de datos.",
-          "tags": ["Sin confirmar"]
+          "tags": [
+            "Sin confirmar"
+          ]
         }
       ]
     },
@@ -586,7 +755,9 @@
           "color": "#991b1b",
           "initials": "AM",
           "summary": "Intento de intrusión contenido mediante protocolos de seguridad municipales.",
-          "tags": ["Intrusión contenida"]
+          "tags": [
+            "Intrusión contenida"
+          ]
         },
         {
           "org": "CIRSA",
@@ -594,7 +765,10 @@
           "color": "#ca8a04",
           "initials": "CI",
           "summary": "Grupo Sarcoma reclama datos de 4.790 empleados y credenciales SSO/SAML.",
-          "tags": ["Empleados", "SSO/SAML"]
+          "tags": [
+            "Empleados",
+            "SSO/SAML"
+          ]
         },
         {
           "org": "INE",
@@ -602,7 +776,9 @@
           "color": "#b91c1c",
           "initials": "IN",
           "summary": "Actor ShinyHunters reclama en foros un lote de 40 millones de registros.",
-          "tags": ["40 M reclamados"]
+          "tags": [
+            "40 M reclamados"
+          ]
         },
         {
           "org": "Canon Marketing Japan",
@@ -611,7 +787,10 @@
           "color": "#dc2626",
           "initials": "CA",
           "summary": "Fuga en plataforma KARTE: 3,66 millones de registros afectados.",
-          "tags": ["3,66 M registros", "INT"]
+          "tags": [
+            "3,66 M registros",
+            "INT"
+          ]
         },
         {
           "org": "Rolex",
@@ -620,7 +799,10 @@
           "color": "#15803d",
           "initials": "RX",
           "summary": "Aviso a clientes el 18 dic: exposición de nombre y datos de contacto.",
-          "tags": ["Nombre", "Contacto"]
+          "tags": [
+            "Nombre",
+            "Contacto"
+          ]
         },
         {
           "org": "itch.io",
@@ -629,7 +811,10 @@
           "color": "#f43f5e",
           "initials": "IT",
           "summary": "Exposición de base histórica: nombres de usuario, correos y hashes.",
-          "tags": ["Usuarios", "Hashes"]
+          "tags": [
+            "Usuarios",
+            "Hashes"
+          ]
         },
         {
           "org": "Yodeck",
@@ -638,7 +823,10 @@
           "color": "#7c3aed",
           "initials": "YO",
           "summary": "Acceso no autorizado a entorno cloud con potencial exposición de datos de cuentas.",
-          "tags": ["Cloud", "Cuentas"]
+          "tags": [
+            "Cloud",
+            "Cuentas"
+          ]
         },
         {
           "org": "Fuerzas de seguridad españolas",
@@ -646,7 +834,9 @@
           "color": "#334155",
           "initials": "FS",
           "summary": "Reclamación pública sobre un conjunto de 2.400 registros profesionales.",
-          "tags": ["2.400 registros"]
+          "tags": [
+            "2.400 registros"
+          ]
         }
       ]
     },
@@ -661,7 +851,10 @@
           "initials": "DG",
           "url": "https://brechas.es/brecha/dgt-2026-12-21/",
           "summary": "Incidente de ciberseguridad que interrumpe la sincronización de miDGT y la sede electrónica; sin fuga confirmada.",
-          "tags": ["miDGT", "Sede electrónica"]
+          "tags": [
+            "miDGT",
+            "Sede electrónica"
+          ]
         },
         {
           "org": "Diputación de Badajoz",
@@ -669,7 +862,9 @@
           "color": "#15803d",
           "initials": "DB",
           "summary": "Ciberataque que provoca caída temporal de ordenadores, correo corporativo y telefonía.",
-          "tags": ["Servicios caídos"]
+          "tags": [
+            "Servicios caídos"
+          ]
         },
         {
           "org": "Kutxabank",
@@ -677,7 +872,10 @@
           "color": "#0f172a",
           "initials": "KB",
           "summary": "Ciberataque sufrido por un proveedor externo con afectación a datos personales.",
-          "tags": ["Proveedor externo", "Datos personales"]
+          "tags": [
+            "Proveedor externo",
+            "Datos personales"
+          ]
         },
         {
           "org": "Brico Dépôt",
@@ -685,7 +883,10 @@
           "color": "#dc2626",
           "initials": "BD",
           "summary": "Aviso por correo a clientes: exposición de datos asociados a pedidos y reseñas.",
-          "tags": ["Pedidos", "Reseñas"]
+          "tags": [
+            "Pedidos",
+            "Reseñas"
+          ]
         },
         {
           "org": "Avanza Zaragoza",
@@ -693,7 +894,10 @@
           "color": "#e11d48",
           "initials": "AZ",
           "summary": "Ciberataque deja temporalmente inoperativas la app, la web y la recarga online.",
-          "tags": ["App y web", "Transporte"]
+          "tags": [
+            "App y web",
+            "Transporte"
+          ]
         },
         {
           "org": "Grupo2000",
@@ -701,7 +905,10 @@
           "color": "#0284c7",
           "initials": "G2",
           "summary": "Notificación por correo tras envío fraudulento suplantando comunicaciones externas.",
-          "tags": ["Correo", "Suplantación"]
+          "tags": [
+            "Correo",
+            "Suplantación"
+          ]
         },
         {
           "org": "AECID",
@@ -709,7 +916,10 @@
           "color": "#b45309",
           "initials": "AE",
           "summary": "Grupo Eclipse incluye al organismo en su portal de fugas; pendiente de confirmación.",
-          "tags": ["Reclamado", "Sin confirmar"]
+          "tags": [
+            "Reclamado",
+            "Sin confirmar"
+          ]
         },
         {
           "org": "Yepoda",
@@ -718,7 +928,10 @@
           "color": "#db2777",
           "initials": "YP",
           "summary": "Aviso a clientes por incidente vía proveedor Yotpo: pedidos y datos de contacto.",
-          "tags": ["Pedidos", "Yotpo"]
+          "tags": [
+            "Pedidos",
+            "Yotpo"
+          ]
         },
         {
           "org": "Five Guys",
@@ -727,7 +940,9 @@
           "color": "#dc2626",
           "initials": "FG",
           "summary": "Notificación por acceso a proveedor Squarepoint con exposición de documentación.",
-          "tags": ["Proveedor externo"]
+          "tags": [
+            "Proveedor externo"
+          ]
         }
       ]
     },
@@ -741,7 +956,10 @@
           "color": "#e11d48",
           "initials": "OC",
           "summary": "Acceso no autorizado con exposición de nombre, apellidos y tipología de póliza/cliente.",
-          "tags": ["Nombre", "Seguros"]
+          "tags": [
+            "Nombre",
+            "Seguros"
+          ]
         },
         {
           "org": "FISERSA",
@@ -749,7 +967,10 @@
           "color": "#0284c7",
           "initials": "FI",
           "summary": "Acceso a datos de 52.000 usuarios municipales: nombre, DNI y contacto.",
-          "tags": ["52.000 usuarios", "DNI"]
+          "tags": [
+            "52.000 usuarios",
+            "DNI"
+          ]
         },
         {
           "org": "Universidad de Córdoba",
@@ -757,7 +978,10 @@
           "color": "#7f1d1d",
           "initials": "UC",
           "summary": "Brecha en plataforma Moodle con exposición de nombre y fotografía de unos 2.000 alumnos.",
-          "tags": ["2.000 alumnos", "Moodle"]
+          "tags": [
+            "2.000 alumnos",
+            "Moodle"
+          ]
         },
         {
           "org": "Consorcio de Aguas de Fuerteventura",
@@ -765,7 +989,10 @@
           "color": "#0369a1",
           "initials": "CA",
           "summary": "Acceso a servidor con exposición de DNI y numeración de cuenta bancaria de abonados.",
-          "tags": ["DNI", "Cuenta bancaria"]
+          "tags": [
+            "DNI",
+            "Cuenta bancaria"
+          ]
         },
         {
           "org": "Trivago Deals",
@@ -774,7 +1001,10 @@
           "color": "#f59e0b",
           "initials": "TV",
           "summary": "Acceso no autorizado a reservas: nombre, contacto, hotel y fechas de estancia.",
-          "tags": ["Reservas", "Hotel"]
+          "tags": [
+            "Reservas",
+            "Hotel"
+          ]
         },
         {
           "org": "wecity",
@@ -782,7 +1012,10 @@
           "color": "#1e293b",
           "initials": "WC",
           "summary": "Aviso por correo: intrusión en servidor con afectación a datos identificativos y financieros.",
-          "tags": ["DNI", "IBAN"]
+          "tags": [
+            "DNI",
+            "IBAN"
+          ]
         },
         {
           "org": "Apartamentos 3000",
@@ -790,7 +1023,10 @@
           "color": "#0d9488",
           "initials": "A3",
           "summary": "Notificación por acceso interno no autorizado a datos de contacto y reservas.",
-          "tags": ["Contacto", "Reservas"]
+          "tags": [
+            "Contacto",
+            "Reservas"
+          ]
         },
         {
           "org": "Procomobel",
@@ -798,7 +1034,10 @@
           "color": "#475569",
           "initials": "PR",
           "summary": "Aviso a clientes por acceso no autorizado a la tienda online y registro de pedidos.",
-          "tags": ["Tienda online", "Pedidos"]
+          "tags": [
+            "Tienda online",
+            "Pedidos"
+          ]
         },
         {
           "org": "Alpinestars",
@@ -807,7 +1046,10 @@
           "color": "#dc2626",
           "initials": "AL",
           "summary": "Aviso por correo electrónico (incidente vía Yotpo): datos de contacto e historial de compras.",
-          "tags": ["Contacto", "Compras"]
+          "tags": [
+            "Contacto",
+            "Compras"
+          ]
         }
       ]
     }
