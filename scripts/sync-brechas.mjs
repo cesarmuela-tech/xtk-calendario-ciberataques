@@ -2,10 +2,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 const OUTPUT_FILE = path.resolve("hackviento-2026-12.json");
+const XATAKA_LINKS_FILE = path.resolve("xataka-links.json");
+
 const MCP_URL = "https://brechas.es/mcp";
-const RSS_URLS = [
+const BRECHAS_RSS_URLS = [
   "https://brechas.es/rss.xml",
   "https://brechas.es/feed.xml"
+];
+const XATAKA_RSS_URLS = [
+  "https://www.xataka.com/feedburner.xml",
+  "https://www.xataka.com/index.xml"
 ];
 
 const YEAR = 2026;
@@ -14,10 +20,28 @@ const MONTH = 12;
 const WEEKDAYS = ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"];
 const PALETTE = ["#1d4ed8", "#0284c7", "#0d9488", "#15803d", "#dc2626", "#ea580c", "#7e22ce", "#334155"];
 
+// Palabras clave para asegurar que una noticia del RSS de Xataka trata de ciberseguridad
+const CYBER_KEYWORDS = [
+  "ciberataque", "ciberataques", "hackeo", "hackeado", "hackeada", "hackers",
+  "brecha", "filtracion", "filtraciones", "ransomware", "ciberseguridad",
+  "robo de datos", "datos personales", "fuga de datos", "vulnerabilidad",
+  "acceso no autorizado", "aepd", "shinyhunters", "exfiltracion"
+];
+
 const COMMON_HEADERS = {
   "User-Agent": "Mozilla/5.0 (compatible; XatakaHackvientoBot/1.0; +https://www.xataka.com)",
   "Accept-Language": "es-ES,es;q=0.9"
 };
+
+function normalizeText(str) {
+  return String(str || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
 
 function colorForOrg(name) {
   let hash = 0;
@@ -37,8 +61,25 @@ function formatTodayEs() {
   return `${now.getDate()} ${months[now.getMonth()]} ${now.getFullYear()}`;
 }
 
+function decodeXml(str) {
+  return String(str || "")
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractTag(block, tag) {
+  const match = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, "i"));
+  return match ? decodeXml(match) : "";
+}
+
 function parseMcpResponseText(rawText) {
-  // Soporta tanto JSON directo como Server-Sent Events (data: {...})
   const trimmed = rawText.trim();
   if (trimmed.startsWith("{")) {
     return JSON.parse(trimmed);
@@ -60,7 +101,7 @@ function parseMcpResponseText(rawText) {
 }
 
 async function fetchViaMcp() {
-  console.log("Intentando consultar brechas.es vía MCP...");
+  console.log("Consultando brechas.es vía MCP...");
   const response = await fetch(MCP_URL, {
     method: "POST",
     headers: {
@@ -104,28 +145,10 @@ async function fetchViaMcp() {
   return items;
 }
 
-function decodeXml(str) {
-  return String(str || "")
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function extractTag(block, tag) {
-  const match = block.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, "i"));
-  return match ? decodeXml(match) : "";
-}
-
-async function fetchViaRss() {
+async function fetchViaBrechasRss() {
   let lastErr = null;
-  for (const rssUrl of RSS_URLS) {
-    console.log(`Intentando respaldo vía RSS: ${rssUrl}`);
+  for (const rssUrl of BRECHAS_RSS_URLS) {
+    console.log(`Consultando respaldo RSS de brechas.es: ${rssUrl}`);
     const response = await fetch(rssUrl, {
       headers: {
         ...COMMON_HEADERS,
@@ -140,7 +163,7 @@ async function fetchViaRss() {
 
     const xml = await response.text();
     const itemMatches = xml.match(/<item[\s\S]*?<\/item>/gi) || [];
-    const items = itemMatches.map((block) => {
+    return itemMatches.map((block) => {
       const title = extractTag(block, "title");
       const link = extractTag(block, "link");
       const pubDate = extractTag(block, "pubDate");
@@ -151,7 +174,6 @@ async function fetchViaRss() {
           ? parsedDate.toISOString().slice(0, 10)
           : "";
 
-      // Limpiar prefijos típicos del título si existen (ej. "Empresa — Brecha...")
       const org = title.split(/\s+[—–-]\s+|\s*:\s*/)[0].trim() || title;
 
       return {
@@ -163,11 +185,9 @@ async function fetchViaRss() {
         data_types: ["Registro brechas.es"]
       };
     });
-
-    return items;
   }
 
-  throw lastErr || new Error("No se pudo leer ningún feed RSS.");
+  throw lastErr || new Error("No se pudo leer ningún feed RSS de brechas.es.");
 }
 
 async function fetchDecemberBreaches() {
@@ -179,22 +199,110 @@ async function fetchDecemberBreaches() {
       console.log(`Obtenidos ${mcpItems.length} registros desde MCP.`);
       return mcpItems;
     }
-    errors.push("MCP respondió 200 pero sin registros parseables.");
+    errors.push("MCP respondió 200 sin registros parseables.");
   } catch (err) {
     console.warn(`Aviso MCP: ${err.message}`);
     errors.push(err.message);
   }
 
   try {
-    const rssItems = await fetchViaRss();
-    console.log(`Obtenidos ${rssItems.length} registros desde RSS.`);
+    const rssItems = await fetchViaBrechasRss();
+    console.log(`Obtenidos ${rssItems.length} registros desde RSS de brechas.es.`);
     return rssItems;
   } catch (err) {
-    console.warn(`Aviso RSS: ${err.message}`);
+    console.warn(`Aviso RSS brechas.es: ${err.message}`);
     errors.push(err.message);
   }
 
-  throw new Error(`Todas las fuentes fallaron (${errors.join(" | ")})`);
+  throw new Error(`Todas las fuentes de brechas.es fallaron (${errors.join(" | ")})`);
+}
+
+async function fetchXatakaCyberArticles() {
+  for (const rssUrl of XATAKA_RSS_URLS) {
+    try {
+      console.log(`Consultando RSS de Xataka: ${rssUrl}`);
+      const response = await fetch(rssUrl, {
+        headers: {
+          ...COMMON_HEADERS,
+          "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8"
+        }
+      });
+      if (!response.ok) continue;
+
+      const xml = await response.text();
+      const itemMatches = xml.match(/<item[\s\S]*?<\/item>/gi) || [];
+      const articles = [];
+
+      for (const block of itemMatches) {
+        const title = extractTag(block, "title");
+        const link = extractTag(block, "link");
+        const description = extractTag(block, "description");
+        if (!title || !link) continue;
+
+        const normFull = normalizeText(`${title} ${description}`);
+        const isCyber = CYBER_KEYWORDS.some((kw) => normFull.includes(kw));
+        if (!isCyber) continue;
+
+        articles.push({
+          title,
+          normTitle: normalizeText(title),
+          normFull,
+          url: link
+        });
+      }
+
+      console.log(`Artículos de ciberseguridad detectados en RSS de Xataka: ${articles.length}`);
+      return articles;
+    } catch (err) {
+      console.warn(`Aviso RSS Xataka (${rssUrl}): ${err.message}`);
+    }
+  }
+  return [];
+}
+
+function loadManualXatakaLinks() {
+  if (!fs.existsSync(XATAKA_LINKS_FILE)) return [];
+  try {
+    const raw = JSON.parse(fs.readFileSync(XATAKA_LINKS_FILE, "utf8"));
+    return Object.entries(raw)
+      .filter(([, url]) => typeof url === "string" && url.trim().startsWith("http"))
+      .map(([orgKey, url]) => ({
+        normKey: normalizeText(orgKey),
+        url: url.trim()
+      }))
+      .filter((entry) => entry.normKey.length >= 2);
+  } catch (err) {
+    console.warn(`Aviso leyendo xataka-links.json: ${err.message}`);
+    return [];
+  }
+}
+
+function findManualLink(orgName, manualLinks) {
+  const normOrg = normalizeText(orgName);
+  const exact = manualLinks.find((m) => m.normKey === normOrg);
+  if (exact) return exact.url;
+  const partial = manualLinks.find(
+    (m) => normOrg.includes(m.normKey) || m.normKey.includes(normOrg)
+  );
+  return partial ? partial.url : "";
+}
+
+function findRssLink(orgName, xatakaArticles) {
+  // Tomamos el nombre base antes de paréntesis (ej. "DGT (Dirección General...)" -> "dgt")
+  const baseName = orgName.split("(")[0].trim();
+  const normBase = normalizeText(baseName);
+  if (normBase.length < 3) return "";
+
+  const wordRegex = new RegExp(`\\b${normBase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+  const titleMatch = xatakaArticles.find((a) => wordRegex.test(a.normTitle));
+  if (titleMatch) return titleMatch.url;
+
+  // Para nombres suficientemente específicos (>= 5 caracteres), permitimos coincidencia en entradilla
+  if (normBase.length >= 5) {
+    const bodyMatch = xatakaArticles.find((a) => wordRegex.test(a.normFull));
+    if (bodyMatch) return bodyMatch.url;
+  }
+  return "";
 }
 
 function loadExisting() {
@@ -212,7 +320,12 @@ async function main() {
     byDay.set(Number(d.day), d);
   }
 
-  const remoteItems = await fetchDecemberBreaches();
+  const [remoteItems, xatakaArticles] = await Promise.all([
+    fetchDecemberBreaches(),
+    fetchXatakaCyberArticles()
+  ]);
+  const manualLinks = loadManualXatakaLinks();
+
   let addedCount = 0;
 
   for (const item of remoteItems) {
@@ -235,7 +348,7 @@ async function main() {
 
     const dayEntry = byDay.get(dayNum);
     const alreadyExists = dayEntry.cases.some(
-      (c) => c.org.toLowerCase() === orgName.toLowerCase()
+      (c) => normalizeText(c.org) === normalizeText(orgName)
     );
     if (alreadyExists) continue;
 
@@ -256,6 +369,26 @@ async function main() {
     addedCount++;
   }
 
+  // Enriquecer todos los casos con enlaces de Xataka (prioridad: xataka-links.json > ya guardado > RSS)
+  let linkedCount = 0;
+  for (const dayEntry of byDay.values()) {
+    for (const c of dayEntry.cases) {
+      const manualUrl = findManualLink(c.org, manualLinks);
+      if (manualUrl) {
+        c.xatakaUrl = manualUrl;
+        linkedCount++;
+      } else if (!c.xatakaUrl) {
+        const rssUrl = findRssLink(c.org, xatakaArticles);
+        if (rssUrl) {
+          c.xatakaUrl = rssUrl;
+          linkedCount++;
+        }
+      } else {
+        linkedCount++;
+      }
+    }
+  }
+
   const sortedDays = Array.from(byDay.values()).sort((a, b) => a.day - b.day);
   const finalJson = {
     updatedAt: formatTodayEs(),
@@ -265,7 +398,7 @@ async function main() {
   };
 
   fs.writeFileSync(OUTPUT_FILE, JSON.stringify(finalJson, null, 2) + "\n", "utf8");
-  console.log(`Sincronización completada. Casos nuevos añadidos: ${addedCount}`);
+  console.log(`Sincronización completada. Nuevos casos: ${addedCount} | Casos con enlace a Xataka: ${linkedCount}`);
 }
 
 main().catch((err) => {
