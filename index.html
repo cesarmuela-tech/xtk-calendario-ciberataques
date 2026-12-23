@@ -1,0 +1,1992 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendario de Hackviento — Ciberataques en España (Diciembre 2026)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f1f2f4;
+      --surface: #ffffff;
+      --surface-alt: #f7f8fa;
+      --surface-dark: #14171a;
+      --surface-dark-2: #1e2329;
+      --border: #e1e4e8;
+      --border-strong: #c8cdd4;
+      --ink: #14171a;
+      --ink-secondary: #3d454d;
+      --muted: #68737d;
+      --xtk-lime: #75b800;
+      --xtk-lime-bright: #8ad800;
+      --xtk-lime-dark: #578a00;
+      --xtk-lime-soft: #f2f9e6;
+      --xtk-teal: #009385;
+      --status-confirmado-bg: #e7f6ec;
+      --status-confirmado-ink: #116932;
+      --status-reclamado-bg: #fef3c7;
+      --status-reclamado-ink: #9a5b00;
+      --status-informado-bg: #e0effe;
+      --status-informado-ink: #175cd3;
+      --status-int-bg: #f2ebfe;
+      --status-int-ink: #6927da;
+      --radius-sm: 2px;
+      --radius-md: 4px;
+      --radius-lg: 6px;
+      --shadow-sm: 0 1px 2px rgba(20, 23, 26, 0.06);
+      --shadow-md: 0 6px 20px rgba(20, 23, 26, 0.09);
+      --shadow-lg: 0 20px 44px rgba(20, 23, 26, 0.28);
+      --font-display: "Oswald", "Arial Narrow", Impact, system-ui, sans-serif;
+      --font: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hackviento-shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+
+    .calendar-sheet {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--xtk-lime-bright);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Ocultar anillas del calendario de pared original */
+    .spiral-bar {
+      display: none;
+    }
+
+    .spiral-ring {
+      display: none;
+    }
+
+    /* Cabecera principal estilo Especial Xataka (oscura + acento lima) */
+    .hv-header {
+      padding: 24px 28px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      background: linear-gradient(135deg, var(--surface-dark) 0%, #1c2228 65%, #192616 100%);
+      color: #ffffff;
+      border-bottom: 1px solid #2b3138;
+      position: relative;
+    }
+
+    .hv-header::after {
+      content: "";
+      position: absolute;
+      left: 28px;
+      bottom: 0;
+      width: 72px;
+      height: 3px;
+      background: var(--xtk-lime-bright);
+    }
+
+    .hv-title-block {
+      flex: 1 1 520px;
+    }
+
+    .hv-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(138, 216, 0, 0.14);
+      border: 1px solid rgba(138, 216, 0, 0.4);
+      color: var(--xtk-lime-bright);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 10px;
+    }
+
+    .hv-eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 1px;
+      background: var(--xtk-lime-bright);
+      box-shadow: 0 0 0 3px rgba(138, 216, 0, 0.22);
+    }
+
+    .hv-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.6vw, 40px);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .hv-title span {
+      display: block;
+      color: var(--xtk-lime-bright);
+    }
+
+    .hv-subtitle {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: #b8c2cc;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hv-subtitle a {
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--xtk-lime-bright);
+      text-underline-offset: 3px;
+    }
+
+    .hv-subtitle a:hover {
+      color: var(--xtk-lime-bright);
+    }
+
+    /* Módulo KPI Diciembre 2026 estilo Xataka */
+    .hv-badge-box {
+      background: var(--surface-dark-2);
+      color: #ffffff;
+      border: 1px solid #323a43;
+      border-left: 4px solid var(--xtk-lime-bright);
+      border-radius: var(--radius-md);
+      padding: 12px 18px;
+      text-align: right;
+      min-width: 185px;
+      flex-shrink: 0;
+    }
+
+    .hv-badge-month {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #9aa5b1;
+    }
+
+    .hv-badge-year {
+      font-family: var(--font-display);
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.01em;
+      margin: 3px 0 8px;
+      color: #ffffff;
+    }
+
+    .hv-badge-stats {
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--xtk-lime-bright);
+      color: #11160b;
+      padding: 3px 8px;
+      border-radius: var(--radius-sm);
+      display: inline-block;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    /* Barra de herramientas editorial */
+    .hv-toolbar {
+      padding: 12px 28px;
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .hv-search-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      flex: 1 1 340px;
+    }
+
+    .hv-search-wrap {
+      position: relative;
+      flex: 1 1 220px;
+      max-width: 340px;
+    }
+
+    .hv-search-icon {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 15px;
+      height: 15px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .hv-search-input {
+      width: 100%;
+      padding: 8px 12px 8px 34px;
+      font: inherit;
+      font-size: 13px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--ink);
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .hv-search-input:focus {
+      outline: none;
+      border-color: var(--xtk-lime-dark);
+      box-shadow: 0 0 0 3px rgba(117, 184, 0, 0.18);
+    }
+
+    .hv-filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+      background: #eef1f4;
+    }
+
+    .filter-pill:focus-visible {
+      outline: 2px solid var(--xtk-lime-dark);
+      outline-offset: 2px;
+    }
+
+    .filter-pill.active {
+      background: var(--surface-dark);
+      color: #ffffff;
+      border-color: var(--surface-dark);
+      box-shadow: inset 0 -2px 0 var(--xtk-lime-bright);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-confirmado { background: #16a34a; }
+    .dot-reclamado { background: #d97706; }
+    .dot-informado { background: #2563eb; }
+
+    .hv-controls-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      background: #e3e6ea;
+      padding: 3px;
+      border-radius: var(--radius-sm);
+    }
+
+    .mode-btn {
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: transparent;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .mode-btn.active {
+      background: var(--surface-dark);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .mode-btn:focus-visible {
+      outline: 2px solid var(--xtk-lime-dark);
+      outline-offset: 1px;
+    }
+
+    .sync-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .sync-pill:hover {
+      border-color: var(--xtk-lime-dark);
+      color: var(--ink);
+    }
+
+    .sync-pill:focus-visible {
+      outline: 2px solid var(--xtk-lime-dark);
+      outline-offset: 2px;
+    }
+
+    .sync-indicator {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--xtk-lime);
+    }
+
+    .sync-indicator.syncing {
+      background: #eab308;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    /* Vista compacta para Portada de Xataka */
+    .portada-strip {
+      display: none;
+      padding: 18px 28px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(90deg, var(--xtk-lime-soft) 0%, #ffffff 55%);
+    }
+
+    .hackviento-shell.is-compact .portada-strip {
+      display: block;
+    }
+
+    .hackviento-shell.is-compact .calendar-full-area {
+      display: none;
+    }
+
+    .portada-strip-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .portada-strip-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .portada-days-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    .portada-day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--xtk-lime);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      cursor: pointer;
+      text-align: left;
+      font: inherit;
+      transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .portada-day-card:hover {
+      border-color: var(--surface-dark);
+      border-left-color: var(--xtk-lime-bright);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .portada-day-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .portada-day-num {
+      font-family: var(--font-display);
+      font-size: 19px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .portada-day-names {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Cabecera días de la semana */
+    .weekdays-row {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 10px;
+      padding: 16px 24px 8px;
+      text-align: left;
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .weekdays-row span {
+      padding-left: 4px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 4px;
+    }
+
+    .weekdays-row span.weekend {
+      color: var(--xtk-lime-dark);
+      border-bottom-color: var(--xtk-lime);
+    }
+
+    /* Rejilla del calendario editorial */
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 10px;
+      padding: 6px 24px 24px;
+    }
+
+    .day-offset {
+      background: #f8f9fb;
+      border: 1px solid #eceff2;
+      border-radius: var(--radius-md);
+      min-height: 140px;
+    }
+
+    .day-door {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--surface-dark);
+      border-radius: var(--radius-md);
+      padding: 11px;
+      min-height: 160px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+      font: inherit;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+    }
+
+    .day-door:hover {
+      border-color: var(--xtk-lime);
+      border-top-color: var(--xtk-lime-bright);
+      box-shadow: 0 8px 20px rgba(20, 23, 26, 0.09);
+      transform: translateY(-2px);
+    }
+
+    .day-door:focus-visible {
+      outline: 2px solid var(--xtk-lime-dark);
+      outline-offset: 2px;
+    }
+
+    .day-door.is-dimmed {
+      opacity: 0.24;
+      filter: grayscale(0.85);
+    }
+
+    .day-door.weekend .day-number {
+      color: var(--xtk-lime-dark);
+    }
+
+    .day-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f0f2f5;
+      position: relative;
+      z-index: 2;
+    }
+
+    .day-number {
+      font-family: var(--font-display);
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .day-badges {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .chip {
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 2.5px 6px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+    }
+
+    .chip-count {
+      background: var(--surface-dark);
+      color: var(--xtk-lime-bright);
+    }
+
+    .chip-confirmado {
+      background: var(--status-confirmado-bg);
+      color: var(--status-confirmado-ink);
+    }
+
+    .chip-reclamado {
+      background: var(--status-reclamado-bg);
+      color: var(--status-reclamado-ink);
+    }
+
+    .chip-informado {
+      background: var(--status-informado-bg);
+      color: var(--status-informado-ink);
+    }
+
+    .chip-int {
+      background: var(--status-int-bg);
+      color: var(--status-int-ink);
+    }
+
+    .chip-pending {
+      background: #e9edf2;
+      color: #525d68;
+    }
+
+    /* Contenido de casos dentro de cada tarjeta diaria */
+    .day-cases {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex: 1;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Caso único destacado (maquetación editorial, no centrada tipo postal) */
+    .single-case-feature {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      padding-top: 2px;
+      gap: 8px;
+    }
+
+    .single-case-logo {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      color: #ffffff;
+      margin: 0;
+      letter-spacing: 0.02em;
+    }
+
+    .single-case-name {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .single-case-desc {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.32;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Lista compacta cuando hay múltiples casos */
+    .case-mini-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      font-size: 11.5px;
+      line-height: 1.22;
+    }
+
+    .case-mini-avatar {
+      width: 17px;
+      height: 17px;
+      border-radius: 2px;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-top: 1px;
+    }
+
+    .case-mini-text {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .case-mini-org {
+      font-weight: 700;
+      color: var(--ink);
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .case-mini-sub {
+      font-size: 10px;
+      color: var(--muted);
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .more-cases-tag {
+      margin-top: auto;
+      padding-top: 5px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--xtk-lime-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    /* Ventanas cerradas (días 23-31): estilo cápsula bloqueada tech Xataka, sin lazos rosas */
+    .day-door.is-locked {
+      background: repeating-linear-gradient(
+        -45deg,
+        #f7f8fa,
+        #f7f8fa 8px,
+        #f0f2f5 8px,
+        #f0f2f5 16px
+      );
+      border-color: var(--border);
+      border-top-color: #9aa5b1;
+    }
+
+    .day-door.is-locked:hover {
+      border-color: var(--xtk-lime);
+      border-top-color: var(--xtk-lime-dark);
+    }
+
+    .locked-center {
+      position: relative;
+      z-index: 2;
+      margin: auto 0;
+      text-align: center;
+      background: var(--surface);
+      padding: 10px 8px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--xtk-lime);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .locked-bow {
+      font-size: 14px;
+      line-height: 1;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .locked-title {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--ink);
+      display: block;
+    }
+
+    .locked-sub {
+      font-size: 10px;
+      color: var(--muted);
+      display: block;
+      margin-top: 1px;
+    }
+
+    /* Estado sin resultados de búsqueda */
+    .empty-filter-state {
+      display: none;
+      margin: 0 24px 24px;
+      padding: 28px 20px;
+      text-align: center;
+      background: var(--surface-alt);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+    }
+
+    .empty-filter-state.visible {
+      display: block;
+    }
+
+    .empty-filter-state p {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    /* Pie del calendario (leyenda + fuente) */
+    .hv-footer {
+      padding: 14px 28px;
+      background: var(--surface-dark);
+      border-top: 2px solid var(--xtk-lime-bright);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: #9aa5b1;
+    }
+
+    .hv-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .dot-int {
+      background: #a855f7;
+    }
+
+    .hv-meta-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-code-guide {
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--xtk-lime-bright);
+      background: transparent;
+      color: var(--xtk-lime-bright);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .portada-strip .btn-code-guide,
+    .empty-filter-state .btn-code-guide {
+      background: var(--surface-dark);
+      border-color: var(--surface-dark);
+      color: #ffffff;
+    }
+
+    .btn-code-guide:hover {
+      background: var(--xtk-lime-bright);
+      color: #11160b;
+      border-color: var(--xtk-lime-bright);
+    }
+
+    /* Modal de detalle de día y Modal técnico de integración */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 23, 26, 0.68);
+      backdrop-filter: blur(2px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      background: var(--surface);
+      border-radius: var(--radius-md);
+      width: 100%;
+      max-width: 680px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--xtk-lime-bright);
+      overflow: hidden;
+      animation: modalIn 0.16s ease-out;
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(8px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid #2b3138;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface-dark);
+      color: #ffffff;
+    }
+
+    .modal-day-kicker {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--xtk-lime-bright);
+      margin-bottom: 3px;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .modal-close {
+      background: var(--surface-dark-2);
+      border: 1px solid #38414a;
+      border-radius: var(--radius-sm);
+      width: 34px;
+      height: 34px;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      color: #cbd5e1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: var(--xtk-lime-bright);
+      border-color: var(--xtk-lime-bright);
+      color: #11160b;
+    }
+
+    .modal-body {
+      padding: 20px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .incident-card {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--surface-dark);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .incident-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .incident-org-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .incident-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 12px;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .incident-org {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .incident-summary {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .incident-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 6px;
+      border-top: 1px solid #f1f5f9;
+      font-size: 12px;
+    }
+
+    .incident-data-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .data-tag {
+      background: #eef1f4;
+      color: var(--ink-secondary);
+      padding: 2px 8px;
+      border-radius: var(--radius-sm);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .incident-link {
+      color: var(--xtk-lime-dark);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    .incident-link:hover {
+      text-decoration: underline;
+    }
+
+    .modal-footer-nav {
+      padding: 12px 22px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-alt);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-day-btn {
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .nav-day-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .nav-day-btn:not(:disabled):hover {
+      border-color: var(--surface-dark);
+      background: var(--surface-dark);
+      color: #ffffff;
+    }
+
+    /* Bloques de código en guía de integración */
+    .code-snippet {
+      background: var(--surface-dark);
+      color: #e2e8f0;
+      border-left: 3px solid var(--xtk-lime-bright);
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      overflow-x: auto;
+      line-height: 1.5;
+      margin: 6px 0 0;
+      white-space: pre;
+    }
+
+    .arch-step {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--xtk-lime);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      background: var(--surface);
+    }
+
+    .arch-step h4 {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .arch-step p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    /* Responsividad Móvil y Artículos Estrechos */
+    @media (max-width: 980px) {
+      .weekdays-row {
+        display: none;
+      }
+      .day-offset {
+        display: none;
+      }
+      .calendar-grid {
+        grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hackviento-shell {
+        padding: 8px;
+      }
+      .hv-header {
+        padding: 18px 16px;
+      }
+      .hv-header::after {
+        left: 16px;
+      }
+      .hv-badge-box {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 14px;
+        text-align: left;
+      }
+      .hv-badge-year {
+        font-size: 26px;
+        margin: 0;
+      }
+      .hv-toolbar {
+        padding: 12px 16px;
+      }
+      .portada-strip {
+        padding: 14px 16px;
+      }
+      .calendar-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 12px;
+      }
+      .day-door {
+        min-height: 144px;
+        padding: 9px;
+      }
+      .hv-footer {
+        padding: 14px 16px;
+      }
+    }
+  </style></head>
+<body>
+
+<div class="hackviento-shell" id="hackvientoApp">
+  <div class="calendar-sheet">
+    <!-- Encuadernación de calendario -->
+    <div class="spiral-bar" aria-hidden="true">
+      <span class="spiral-ring"></span><span class="spiral-ring"></span><span class="spiral-ring"></span>
+      <span class="spiral-ring"></span><span class="spiral-ring"></span><span class="spiral-ring"></span>
+      <span class="spiral-ring"></span><span class="spiral-ring"></span><span class="spiral-ring"></span>
+      <span class="spiral-ring"></span><span class="spiral-ring"></span><span class="spiral-ring"></span>
+    </div>
+
+    <!-- Cabecera -->
+    <header class="hv-header">
+      <div class="hv-title-block">
+        <div class="hv-eyebrow">
+          <span class="hv-eyebrow-dot"></span>
+          ESPECIAL CIBERSEGURIDAD · ESPAÑA
+        </div>
+        <h1 class="hv-title">
+          CALENDARIO DE HACKVIENTO
+          <span>DE DATOS DE ESPAÑOLES HACKEADOS</span>
+        </h1>
+        <p class="hv-subtitle">
+          <span>Haz clic en cada día para abrir la ventana y ver los incidentes detectados · 1–31 dic 2026</span>
+          <span>· Datos: <a href="https://brechas.es/" target="_blank" rel="noopener">brechas.es</a> e informes AEPD</span>
+        </p>
+      </div>
+
+      <div class="hv-badge-box" aria-label="Resumen Diciembre 2026">
+        <div>
+          <div class="hv-badge-month">DICIEMBRE</div>
+          <div class="hv-badge-year">2026</div>
+        </div>
+        <div class="hv-badge-stats" id="headerStatsBadge">22 ABIERTOS · 82 CASOS</div>
+      </div>
+    </header>
+
+    <!-- Controles interactivos -->
+    <div class="hv-toolbar">
+      <div class="hv-search-group">
+        <div class="hv-search-wrap">
+          <svg class="hv-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="searchInput" class="hv-search-input" placeholder="Buscar empresa u organismo (ej. Redsys, DGT, Renfe)..." aria-label="Buscar empresa u organismo">
+        </div>
+
+        <div class="hv-filter-pills" role="group" aria-label="Filtrar por estado">
+          <button type="button" class="filter-pill active" data-filter="all">Todos</button>
+          <button type="button" class="filter-pill" data-filter="confirmado"><span class="dot dot-confirmado"></span>Confirmado</button>
+          <button type="button" class="filter-pill" data-filter="reclamado"><span class="dot dot-reclamado"></span>Reclamado</button>
+          <button type="button" class="filter-pill" data-filter="informado"><span class="dot dot-informado"></span>Informado</button>
+        </div>
+      </div>
+
+      <div class="hv-controls-right">
+        <div class="mode-switch" role="tablist" aria-label="Modo de visualización para Xataka">
+          <button type="button" class="mode-btn active" id="modeFullBtn" role="tab" aria-selected="true">Artículo (Completo)</button>
+          <button type="button" class="mode-btn" id="modeCompactBtn" role="tab" aria-selected="false">Portada (Compacto)</button>
+        </div>
+
+        <button type="button" class="sync-pill" id="syncBtn" title="Comprobar actualizaciones del feed JSON configurado">
+          <span class="sync-indicator" id="syncDot"></span>
+          <span id="syncLabel">Feed activo</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tira compacta pensada para módulo de Portada en Xataka -->
+    <section class="portada-strip" aria-label="Resumen reciente para portada">
+      <div class="portada-strip-header">
+        <span class="portada-strip-title">Últimas ventanas abiertas en diciembre (vista módulo de portada)</span>
+        <button type="button" class="btn-code-guide" id="expandFromPortadaBtn">Ver calendario completo (31 días)</button>
+      </div>
+      <div class="portada-days-row" id="portadaRow"></div>
+    </section>
+
+    <!-- Calendario completo (1 a 31 de diciembre de 2026) -->
+    <div class="calendar-full-area">
+      <div class="weekdays-row" aria-hidden="true">
+        <span>L</span>
+        <span>M</span>
+        <span>X</span>
+        <span>J</span>
+        <span>V</span>
+        <span>S</span>
+        <span class="weekend">D</span>
+      </div>
+
+      <div class="calendar-grid" id="calendarGrid"></div>
+
+      <div class="empty-filter-state" id="emptyFilterState">
+        <p>No hay incidentes en diciembre que coincidan con esa búsqueda o filtro.</p>
+        <button type="button" class="btn-code-guide" id="resetFiltersBtn">Mostrar los 31 días</button>
+      </div>
+    </div>
+
+    <!-- Pie de leyenda e integración -->
+    <footer class="hv-footer">
+      <div class="hv-legend">
+        <span class="legend-item"><span class="dot dot-confirmado"></span>Confirmado</span>
+        <span class="legend-item"><span class="dot dot-reclamado"></span>Reclamado</span>
+        <span class="legend-item"><span class="dot dot-informado"></span>Informado</span>
+        <span class="legend-item"><span class="dot dot-int"></span>INT = Internacional con impacto en España</span>
+      </div>
+
+      <div class="hv-meta-links">
+        <span id="lastUpdatedText">Actualizado: 22 dic 2026 · Idea original @adri_sin_an</span>
+        <button type="button" class="btn-code-guide" id="openEmbedGuideBtn">¿Cómo auto-actualizar y embeber en Xataka?</button>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- Modal de Detalle de Día -->
+<div class="modal-backdrop" id="dayModal" role="dialog" aria-modal="true" aria-labelledby="dayModalTitle">
+  <div class="modal-panel">
+    <div class="modal-header">
+      <div>
+        <div class="modal-day-kicker" id="dayModalKicker">DÍA 1 DE DICIEMBRE DE 2026</div>
+        <h2 class="modal-title" id="dayModalTitle">Incidentes registrados</h2>
+      </div>
+      <button type="button" class="modal-close" id="closeDayModal" aria-label="Cerrar detalle">&times;</button>
+    </div>
+    <div class="modal-body" id="dayModalBody"></div>
+    <div class="modal-footer-nav">
+      <button type="button" class="nav-day-btn" id="prevDayBtn">&larr; Día anterior</button>
+      <a href="https://brechas.es/" target="_blank" rel="noopener" class="incident-link">Consultar registro en brechas.es &nearr;</a>
+      <button type="button" class="nav-day-btn" id="nextDayBtn">Día siguiente &rarr;</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal de Arquitectura de Auto-actualización e Integración en Content Foundry -->
+<div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+  <div class="modal-panel">
+    <div class="modal-header">
+      <div>
+        <div class="modal-day-kicker">ARQUITECTURA PARA XATAKA (CONTENT FOUNDRY)</div>
+        <h2 class="modal-title" id="guideModalTitle">Auto-actualización con brechas.es y embed</h2>
+      </div>
+      <button type="button" class="modal-close" id="closeGuideModal" aria-label="Cerrar guía">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div class="arch-step">
+        <h4>1. Cómo funciona la base de datos de brechas.es</h4>
+        <p>El repositorio abierto (<code>github.com/midudev/brechas.es</code>) publica el código bajo licencia MIT, pero la base de fichas no está alojada como JSON estático con CORS abierto en GitHub, sino que expone el servidor MCP público (<code>https://brechas.es/mcp</code> con la herramienta <code>search_breaches</code>) y sus fichas web. Por tanto, hacer un <code>fetch()</code> directo desde el navegador del lector chocaría con CORS y límites de peticiones en portada.</p>
+      </div>
+
+      <div class="arch-step">
+        <h4>2. Conector automático recomendado (GitHub Action / Cloudflare Worker cada hora)</h4>
+        <p>Este HTML ya incorpora <code>fetch(FEED_JSON_URL)</code> con respaldo local inmediato. Solo tenéis que apuntar <code>FEED_JSON_URL</code> a un JSON estático en vuestro CDN/GitHub Pages actualizado cada 30–60 min por un cron ligero que consulte <code>brechas.es/mcp</code>:</p>
+        <div class="code-snippet">// Ejemplo de script cron (Node / Worker) -> genera hackviento-2026-12.json
+const res = await fetch("https://brechas.es/mcp", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({
+    jsonrpc: "2.0", id: 1, method: "tools/call",
+    params: { name: "search_breaches", arguments: { year: 2026 } }
+  })
+});</div>
+      </div>
+
+      <div class="arch-step">
+        <h4>3. Embeber en Artículos y Portada de Xataka (Bloque Rich-content)</h4>
+        <p>El widget emite automáticamente su altura mediante <code>postMessage</code> para evitar doble scroll en móvil y escritorio. Para portada podéis pasar <code>?mode=compact</code> en la URL del iframe:</p>
+        <div class="code-snippet">&lt;iframe id="xtk-hackviento" src="(link removed)"
+  width="100%" height="860" frameborder="0" scrolling="no"
+  style="border:0; width:100%; overflow:hidden;"&gt;&lt;/iframe&gt;
+&lt;script&gt;
+window.addEventListener("message", function(e) {
+  if (e.data &amp;&amp; e.data.type === "xtk-hackviento-resize") {
+    var f = document.getElementById("xtk-hackviento");
+    if (f) f.style.height = e.data.height + "px";
+  }
+});
+&lt;/script&gt;</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  "use strict";
+
+  /**
+   * URL del JSON estático auto-actualizado (p. ej. generado por GitHub Actions / Cloudflare Worker
+   * consultando brechas.es). Si está vacío o falla la red/CORS, el calendario renderiza al instante
+   * el snapshot verificado incluido debajo sin romper la experiencia en portada o artículos.
+   */
+  const FEED_JSON_URL = new URLSearchParams(window.location.search).get("feed") || "";
+
+  // Snapshot real de diciembre de 2026 (casos documentados del 1 al 22 de diciembre; 23-31 pendientes de abrir)
+  const FALLBACK_CALENDAR_DATA = {
+    updatedAt: "22 dic 2026",
+    year: 2026,
+    month: 12,
+    days: [
+      {
+        day: 1, weekday: "Martes",
+        cases: [
+          { org: "Sanitas", status: "confirmado", color: "#0284c7", initials: "SA", summary: "Incidente de seguridad notificado con exposición de datos identificativos y de contacto.", tags: ["Contacto", "Clientes"] },
+          { org: "Dingus", status: "confirmado", color: "#0d9488", initials: "DI", summary: "Acceso no autorizado a plataforma tecnológica hotelera con afectación a reservas.", tags: ["Reservas", "Turismo"] },
+          { org: "pCloud", status: "informado", intl: true, color: "#2563eb", initials: "pC", summary: "Exposición reportada de credenciales y metadatos de cuentas de almacenamiento.", tags: ["Correo", "Cuentas"] },
+          { org: "Vincci Hoteles", status: "confirmado", color: "#1e293b", initials: "VH", summary: "Incidente en sistemas de gestión de reservas y datos de contacto de huéspedes.", tags: ["Nombre", "Reserva"] }
+        ]
+      },
+      {
+        day: 2, weekday: "Miércoles",
+        cases: [
+          { org: "CRUE Universidades Españolas", status: "reclamado", color: "#334155", initials: "CR", summary: "Incidente reclamado sobre registros vinculados a la red universitaria española.", tags: ["Académico", "Contacto"] }
+        ]
+      },
+      {
+        day: 3, weekday: "Jueves",
+        cases: [
+          { org: "Plataforma de pagos española", status: "informado", color: "#1d4ed8", initials: "PP", summary: "Aviso inicial en investigación sobre accesos no autorizados a pasarela de procesamiento.", tags: ["Pagos", "En análisis"] }
+        ]
+      },
+      {
+        day: 4, weekday: "Viernes",
+        cases: [
+          { org: "Naturgy (UFD)", status: "confirmado", color: "#ea580c", initials: "NA", summary: "Comunicación de incidente de seguridad con potencial exposición de datos de suministro y contacto.", tags: ["Suministro", "DNI"] },
+          { org: "Vox", status: "reclamado", color: "#16a34a", initials: "VX", summary: "Filtración reclamada de registros de afiliados y simpatizantes.", tags: ["Contacto", "Afiliación"] },
+          { org: "Diócesis de Bilbao", status: "confirmado", color: "#475569", initials: "DB", summary: "Incidente de seguridad notificado en ficheros administrativos diocesanos.", tags: ["Administrativo"] }
+        ]
+      },
+      {
+        day: 5, weekday: "Sábado",
+        cases: [
+          { org: "MediaMarkt", status: "confirmado", color: "#dc2626", initials: "MM", summary: "Exposición de datos asociados a pedidos y perfiles de clientes.", tags: ["Nombre", "Pedidos", "Contacto"] }
+        ]
+      },
+      {
+        day: 6, weekday: "Domingo",
+        cases: [
+          { org: "LG Energy Solution", status: "confirmado", intl: true, color: "#be123c", initials: "LG", summary: "Incidente corporativo internacional con exposición de documentación técnica y contactos.", tags: ["Corporativo", "INT"] }
+        ]
+      },
+      {
+        day: 7, weekday: "Lunes",
+        cases: [
+          { org: "Milanuncios", status: "confirmado", color: "#16a34a", initials: "MA", summary: "Exposición de correos electrónicos y direcciones de envío de usuarios.", tags: ["Correo", "Dirección de envío"] },
+          { org: "Endesa", status: "reclamado", color: "#2563eb", initials: "EN", summary: "Actor ShinyHunters reclama la sustracción de 20 millones de registros comerciales.", tags: ["20 M reclamados", "Contratos"] },
+          { org: "IONOS", status: "informado", intl: true, color: "#1e3a8a", initials: "IO", summary: "Exposición de credenciales y parámetros de configuración en la nube.", tags: ["Credenciales", "Cloud"] }
+        ]
+      },
+      {
+        day: 8, weekday: "Martes",
+        cases: [
+          { org: "Iberostar", status: "confirmado", color: "#0f3d6e", initials: "IB", summary: "Acceso no autorizado (7–8 dic): exposición de datos identificativos y reservas de clientes.", tags: ["Datos cliente", "Reservas"] }
+        ]
+      },
+      {
+        day: 9, weekday: "Miércoles",
+        cases: [
+          { org: "Junta de Andalucía", status: "reclamado", color: "#15803d", initials: "JA", summary: "Ataque de ransomware MedusaLocker reclamado contra sistemas autonómicos.", tags: ["Ransomware", "Administración"] }
+        ]
+      },
+      {
+        day: 10, weekday: "Jueves",
+        cases: [
+          { org: "Nestlé", status: "confirmado", intl: true, color: "#57534e", initials: "NE", summary: "Ciberataque con afectación a datos de empleados, consumidores y socios comerciales.", tags: ["Empleados", "Consumidores", "INT"] }
+        ]
+      },
+      {
+        day: 11, weekday: "Viernes",
+        cases: [
+          { org: "ONT (Organización Nacional de Trasplantes)", status: "confirmado", color: "#eab308", initials: "ON", summary: "Ciberataque detectado; los procesos de donación y trasplantes permanecieron activos.", tags: ["Sanidad pública"] },
+          { org: "LaLiga", status: "confirmado", color: "#ef4444", initials: "LL", summary: "Acceso ilegítimo a plataforma tecnológica de servicios a aficionados (afecta también al Real Valladolid).", tags: ["Aficionados", "Contacto"] },
+          { org: "Ryanair", status: "confirmado", intl: true, color: "#1d4ed8", initials: "RY", summary: "Afectación estimada a 500.000 pasajeros: datos de contacto y código localizador de vuelo.", tags: ["500.000 pasajeros", "Localizador"] }
+        ]
+      },
+      {
+        day: 12, weekday: "Sábado",
+        cases: [
+          { org: "SEUR", status: "confirmado", color: "#0284c7", initials: "SE", summary: "Filtración por vulnerabilidad en proveedor externo: nombre, dirección postal, teléfono y email de clientes.", tags: ["Nombre", "Dirección", "Teléfono", "Email"] }
+        ]
+      },
+      {
+        day: 13, weekday: "Domingo",
+        cases: [
+          { org: "HM Hospitales", status: "confirmado", color: "#1e40af", initials: "HM", summary: "Filtración de especial sensibilidad: DNI, teléfono de contacto y datos de historia clínica.", tags: ["DNI", "Teléfono", "Historia clínica"] }
+        ]
+      },
+      {
+        day: 14, weekday: "Lunes",
+        cases: [
+          { org: "Redsys", status: "confirmado", color: "#ea580c", initials: "RS", summary: "Incidente en entorno de pagos: hasta 500.000 tarjetas afectadas (número, caducidad y CVV).", tags: ["Tarjetas", "Caducidad", "CVV"] },
+          { org: "Renfe", status: "confirmado", color: "#7e22ce", initials: "RF", summary: "Robo confirmado de correo electrónico, teléfono, tarjeta Más Renfe y clave con hash.", tags: ["Correo", "Más Renfe", "Hash"] },
+          { org: "Douglas", status: "confirmado", color: "#0f766e", initials: "DG", summary: "Acceso a perfiles de cliente e información de contacto asociada.", tags: ["Perfil cliente", "Contacto"] },
+          { org: "Emasesa", status: "confirmado", color: "#0369a1", initials: "EM", summary: "Envío de correo electrónico masivo dejando 787 direcciones visibles en copia abierta.", tags: ["787 correos expuestos"] },
+          { org: "iLovePDF", status: "confirmado", color: "#dc2626", initials: "iL", summary: "Exposición de nombre y dirección de correo electrónico de usuarios registrados.", tags: ["Nombre", "Correo"] }
+        ]
+      },
+      {
+        day: 15, weekday: "Martes",
+        cases: [
+          { org: "Nuek (Indra)", status: "confirmado", color: "#0f172a", initials: "NK", summary: "Ciberataque dirigido a la filial tecnológica de medios de pago.", tags: ["Plataforma de pagos"] },
+          { org: "Santander", status: "reclamado", color: "#dc2626", initials: "SA", summary: "Lote de 270.000 registros de usuarios puesto a la venta en foros subterráneos.", tags: ["270.000 registros"] },
+          { org: "JYSK", status: "confirmado", intl: true, color: "#1d4ed8", initials: "JY", summary: "Exposición de datos de contacto y facturas correspondientes a clientes de empresa.", tags: ["Facturas B2B", "Contacto"] },
+          { org: "ATIB (Illes Balears)", status: "confirmado", color: "#059669", initials: "AT", summary: "Acceso no autorizado a bases de datos tributarias autonómicas (registros sin detallar).", tags: ["Administración", "Tributos"] },
+          { org: "FL Studio", status: "informado", intl: true, color: "#ea580c", initials: "FL", summary: "Vulnerabilidad RCE en paquetes .flp/.zip corregida en versión 2026.2; sin fuga de datos confirmada.", tags: [" Parche 2026.2", "Sin fuga"] }
+        ]
+      },
+      {
+        day: 16, weekday: "Miércoles",
+        cases: [
+          { org: "Aena", status: "confirmado", color: "#65a30d", initials: "AE", summary: "Acceso no autorizado a repositorios y datos de Aena Parking (contacto y matrícula).", tags: ["Matrícula", "Contacto", "Parking"] },
+          { org: "Atida Mifarma", status: "confirmado", color: "#0d9488", initials: "AM", summary: "Exposición de nombre, dirección de correo electrónico y teléfono de clientes.", tags: ["Nombre", "Correo", "Teléfono"] },
+          { org: "Booking.com", status: "confirmado", intl: true, color: "#1e3a8a", initials: "BK", summary: "Incidente con afectación a copias de documento de identidad y verificación facial (selfi).", tags: ["Documento identidad", "Selfi"] },
+          { org: "Finect", status: "confirmado", color: "#2563eb", initials: "FN", summary: "Exposición de datos de contacto y perfil financiero de usuarios.", tags: ["Contacto", "Perfil financiero"] },
+          { org: "Hostelworld", status: "confirmado", intl: true, color: "#f97316", initials: "HW", summary: "Datos de reservas comprometidos: nombre, correo, teléfono, fechas y alojamiento.", tags: ["Reservas", "Contacto"] },
+          { org: "Port Hotels", status: "confirmado", color: "#334155", initials: "PH", summary: "Exposición de nombre completo y detalles de reserva hotelera.", tags: ["Nombre", "Reserva"] }
+        ]
+      },
+      {
+        day: 17, weekday: "Jueves",
+        cases: [
+          { org: "Agencia Tributaria (AEAT)", status: "confirmado", color: "#1d4ed8", initials: "AE", url: "https://brechas.es/", summary: "Consultas masivas no autorizadas en formulario del modelo 289 (devolvía nombre y apellidos a partir del NIF).", tags: ["NIF", "Nombre y apellidos"] },
+          { org: "Grifols", status: "confirmado", color: "#0284c7", initials: "GR", summary: "Incidente de seguridad contenido con exposición limitada de información.", tags: ["Exposición limitada"] },
+          { org: "Hoteles RH", status: "confirmado", color: "#475569", initials: "RH", summary: "Filtración de nombre, correo electrónico y datos de reserva.", tags: ["Nombre", "Correo", "Reserva"] },
+          { org: "Todos Tus Libros", status: "confirmado", color: "#15803d", initials: "TL", summary: "Acceso a datos de contacto, NIF y contraseñas almacenadas de forma cifrada.", tags: ["NIF", "Contraseña cifrada"] }
+        ]
+      },
+      {
+        day: 18, weekday: "Viernes",
+        cases: [
+          { org: "Ministerio del Interior", status: "informado", color: "#1e293b", initials: "MI", summary: "Actividad maliciosa reportada sobre entorno de red SARA y cuentas de correo.", tags: ["Red SARA", "Correo"] },
+          { org: "GLS", status: "confirmado", color: "#1d4ed8", initials: "GL", summary: "Acceso a extranet: exposición de nombre, dirección de entrega, email y teléfono.", tags: ["Dirección", "Teléfono", "Email"] },
+          { org: "Chollometro", status: "confirmado", color: "#ea580c", initials: "CH", summary: "Filtración de nombres de usuario, correos electrónicos y hashes de contraseña.", tags: ["Usuarios", "Hashes"] },
+          { org: "Ibercaja", status: "reclamado", color: "#0369a1", initials: "IC", summary: "Ataque de ransomware reclamado sobre una plataforma gestionada por proveedor externo.", tags: ["Proveedor externo"] },
+          { org: "Aquaservice", status: "confirmado", color: "#0284c7", initials: "AQ", summary: "Exposición de nombre, apellidos y número de DNI de clientes.", tags: ["Nombre", "DNI"] },
+          { org: "Forus", status: "confirmado", color: "#0d9488", initials: "FO", summary: "Brecha en cadena de centros deportivos: nombre, correo, DNI e IBAN de abonados.", tags: ["DNI", "IBAN", "Correo"] },
+          { org: "ICP Logística", status: "reclamado", color: "#4f46e5", initials: "IC", summary: "Grupo TheGentlemen reclama la exfiltración de 700 GB de documentación.", tags: ["700 GB reclamados"] },
+          { org: "Native Instruments", status: "confirmado", intl: true, color: "#18181b", initials: "NI", summary: "Aviso remitido el 18 dic: exposición de nombre, dirección, email y números de serie.", tags: ["Email", "Números de serie"] }
+        ]
+      },
+      {
+        day: 19, weekday: "Sábado",
+        cases: [
+          { org: "Red.es", status: "confirmado", color: "#dc2626", initials: "RE", summary: "Acceso externo no autorizado contenido; la investigación inicial descarta extracción de datos personales.", tags: ["Sistemas TI", "Sin fuga detectada"] },
+          { org: "Ayto. de El Ejido", status: "confirmado", color: "#0284c7", initials: "EE", summary: "Posible acceso no autorizado a datos de la plantilla municipal (DNI y datos laborales).", tags: ["DNI", "Datos laborales"] },
+          { org: "That's English!", status: "confirmado", color: "#16a34a", initials: "TE", summary: "Compromiso de cuenta en Mailchimp utilizada para el envío de correos con ofertas falsas.", tags: ["Mailchimp", "Phishing"] },
+          { org: "TRESC", status: "confirmado", color: "#be123c", initials: "TR", summary: "Sustracción de credenciales de base de datos sin acceso confirmado a los registros.", tags: ["Claves BD"] },
+          { org: "AEMET", status: "informado", color: "#0369a1", initials: "AE", summary: "Reporte de analista sobre intrusión automatizada; pendiente de confirmación oficial.", tags: ["Sin confirmar"] },
+          { org: "Abanca", status: "informado", color: "#1d4ed8", initials: "AB", summary: "Reporte de analista sobre intento de intrusión; sin confirmación de brecha de datos.", tags: ["Sin confirmar"] }
+        ]
+      },
+      {
+        day: 20, weekday: "Domingo",
+        cases: [
+          { org: "Ayuntamiento de Murcia", status: "confirmado", color: "#991b1b", initials: "AM", summary: "Intento de intrusión contenido mediante protocolos de seguridad municipales.", tags: ["Intrusión contenida"] },
+          { org: "CIRSA", status: "reclamado", color: "#ca8a04", initials: "CI", summary: "Grupo Sarcoma reclama datos de 4.790 empleados y credenciales SSO/SAML.", tags: ["Empleados", "SSO/SAML"] },
+          { org: "INE", status: "reclamado", color: "#b91c1c", initials: "IN", summary: "Actor ShinyHunters reclama en foros un lote de 40 millones de registros.", tags: ["40 M reclamados"] },
+          { org: "Canon Marketing Japan", status: "confirmado", intl: true, color: "#dc2626", initials: "CA", summary: "Fuga en plataforma KARTE: 3,66 millones de registros afectados.", tags: ["3,66 M registros", "INT"] },
+          { org: "Rolex", status: "confirmado", intl: true, color: "#15803d", initials: "RX", summary: "Aviso a clientes el 18 dic: exposición de nombre y datos de contacto.", tags: ["Nombre", "Contacto"] },
+          { org: "itch.io", status: "confirmado", intl: true, color: "#f43f5e", initials: "IT", summary: "Exposición de base histórica: nombres de usuario, correos y hashes.", tags: ["Usuarios", "Hashes"] },
+          { org: "Yodeck", status: "confirmado", intl: true, color: "#7c3aed", initials: "YO", summary: "Acceso no autorizado a entorno cloud con potencial exposición de datos de cuentas.", tags: ["Cloud", "Cuentas"] },
+          { org: "Fuerzas de seguridad españolas", status: "reclamado", color: "#334155", initials: "FS", summary: "Reclamación pública sobre un conjunto de 2.400 registros profesionales.", tags: ["2.400 registros"] }
+        ]
+      },
+      {
+        day: 21, weekday: "Lunes",
+        cases: [
+          { org: "DGT (Dirección General de Tráfico)", status: "confirmado", color: "#1d4ed8", initials: "DG", url: "https://brechas.es/brecha/dgt-2026-12-21/", summary: "Incidente de ciberseguridad que interrumpe la sincronización de miDGT y la sede electrónica; sin fuga confirmada.", tags: ["miDGT", "Sede electrónica"] },
+          { org: "Diputación de Badajoz", status: "confirmado", color: "#15803d", initials: "DB", summary: "Ciberataque que provoca caída temporal de ordenadores, correo corporativo y telefonía.", tags: ["Servicios caídos"] },
+          { org: "Kutxabank", status: "confirmado", color: "#0f172a", initials: "KB", summary: "Ciberataque sufrido por un proveedor externo con afectación a datos personales.", tags: ["Proveedor externo", "Datos personales"] },
+          { org: "Brico Dépôt", status: "confirmado", color: "#dc2626", initials: "BD", summary: "Aviso por correo a clientes: exposición de datos asociados a pedidos y reseñas.", tags: ["Pedidos", "Reseñas"] },
+          { org: "Avanza Zaragoza", status: "confirmado", color: "#e11d48", initials: "AZ", summary: "Ciberataque deja temporalmente inoperativas la app, la web y la recarga online.", tags: ["App y web", "Transporte"] },
+          { org: "Grupo2000", status: "confirmado", color: "#0284c7", initials: "G2", summary: "Notificación por correo tras envío fraudulento suplantando comunicaciones externas.", tags: ["Correo", "Suplantación"] },
+          { org: "AECID", status: "reclamado", color: "#b45309", initials: "AE", summary: "Grupo Eclipse incluye al organismo en su portal de fugas; pendiente de confirmación.", tags: ["Reclamado", "Sin confirmar"] },
+          { org: "Yepoda", status: "confirmado", intl: true, color: "#db2777", initials: "YP", summary: "Aviso a clientes por incidente vía proveedor Yotpo: pedidos y datos de contacto.", tags: ["Pedidos", "Yotpo"] },
+          { org: "Five Guys", status: "confirmado", intl: true, color: "#dc2626", initials: "FG", summary: "Notificación por acceso a proveedor Squarepoint con exposición de documentación.", tags: ["Proveedor externo"] }
+        ]
+      },
+      {
+        day: 22, weekday: "Martes",
+        cases: [
+          { org: "Occident", status: "confirmado", color: "#e11d48", initials: "OC", summary: "Acceso no autorizado con exposición de nombre, apellidos y tipología de póliza/cliente.", tags: ["Nombre", "Seguros"] },
+          { org: "FISERSA", status: "confirmado", color: "#0284c7", initials: "FI", summary: "Acceso a datos de 52.000 usuarios municipales: nombre, DNI y contacto.", tags: ["52.000 usuarios", "DNI"] },
+          { org: "Universidad de Córdoba", status: "confirmado", color: "#7f1d1d", initials: "UC", summary: "Brecha en plataforma Moodle con exposición de nombre y fotografía de unos 2.000 alumnos.", tags: ["2.000 alumnos", "Moodle"] },
+          { org: "Consorcio de Aguas de Fuerteventura", status: "confirmado", color: "#0369a1", initials: "CA", summary: "Acceso a servidor con exposición de DNI y numeración de cuenta bancaria de abonados.", tags: ["DNI", "Cuenta bancaria"] },
+          { org: "Trivago Deals", status: "confirmado", intl: true, color: "#f59e0b", initials: "TV", summary: "Acceso no autorizado a reservas: nombre, contacto, hotel y fechas de estancia.", tags: ["Reservas", "Hotel"] },
+          { org: "wecity", status: "confirmado", color: "#1e293b", initials: "WC", summary: "Aviso por correo: intrusión en servidor con afectación a datos identificativos y financieros.", tags: ["DNI", "IBAN"] },
+          { org: "Apartamentos 3000", status: "confirmado", color: "#0d9488", initials: "A3", summary: "Notificación por acceso interno no autorizado a datos de contacto y reservas.", tags: ["Contacto", "Reservas"] },
+          { org: "Procomobel", status: "confirmado", color: "#475569", initials: "PR", summary: "Aviso a clientes por acceso no autorizado a la tienda online y registro de pedidos.", tags: ["Tienda online", "Pedidos"] },
+          { org: "Alpinestars", status: "confirmado", intl: true, color: "#dc2626", initials: "AL", summary: "Aviso por correo electrónico (incidente vía Yotpo): datos de contacto e historial de compras.", tags: ["Contacto", "Compras"] }
+        ]
+      }
+    ]
+  };
+
+  // Completar días 23 al 31 como ventanitas pendientes de abrir si no vienen en el feed
+  const WEEKDAY_NAMES = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"];
+
+  function normalizeCalendarData(raw) {
+    const byDay = new Map();
+    if (raw && Array.isArray(raw.days)) {
+      raw.days.forEach(d => byDay.set(Number(d.day), d));
+    }
+    const fullDays = [];
+    for (let d = 1; d <= 31; d++) {
+      // 1 de diciembre de 2026 es Martes (índice 1 en base Lunes=0 .. Domingo=6)
+      const exactColIndex = d % 7; // d=1->1(M), d=5->5(S), d=6->6(D), d=7->0(L)
+      const exactWeekday = WEEKDAY_NAMES[exactColIndex];
+      const existing = byDay.get(d);
+      fullDays.push({
+        day: d,
+        colIndex: exactColIndex,
+        isWeekend: exactColIndex === 6,
+        weekday: existing && existing.weekday ? existing.weekday : exactWeekday,
+        cases: existing && Array.isArray(existing.cases) ? existing.cases : []
+      });
+    }
+    return {
+      updatedAt: (raw && raw.updatedAt) || "22 dic 2026",
+      days: fullDays
+    };
+  }
+
+  let state = {
+    calendar: normalizeCalendarData(FALLBACK_CALENDAR_DATA),
+    search: "",
+    statusFilter: "all",
+    compactMode: new URLSearchParams(window.location.search).get("mode") === "compact",
+    activeModalDay: null
+  };
+
+  // Referencias DOM
+  const appEl = document.getElementById("hackvientoApp");
+  const gridEl = document.getElementById("calendarGrid");
+  const portadaRowEl = document.getElementById("portadaRow");
+  const headerStatsBadge = document.getElementById("headerStatsBadge");
+  const lastUpdatedText = document.getElementById("lastUpdatedText");
+  const searchInput = document.getElementById("searchInput");
+  const filterButtons = document.querySelectorAll(".filter-pill");
+  const emptyFilterState = document.getElementById("emptyFilterState");
+  const resetFiltersBtn = document.getElementById("resetFiltersBtn");
+  const modeFullBtn = document.getElementById("modeFullBtn");
+  const modeCompactBtn = document.getElementById("modeCompactBtn");
+  const expandFromPortadaBtn = document.getElementById("expandFromPortadaBtn");
+  const syncBtn = document.getElementById("syncBtn");
+  const syncDot = document.getElementById("syncDot");
+  const syncLabel = document.getElementById("syncLabel");
+
+  // Modales
+  const dayModal = document.getElementById("dayModal");
+  const dayModalKicker = document.getElementById("dayModalKicker");
+  const dayModalTitle = document.getElementById("dayModalTitle");
+  const dayModalBody = document.getElementById("dayModalBody");
+  const closeDayModal = document.getElementById("closeDayModal");
+  const prevDayBtn = document.getElementById("prevDayBtn");
+  const nextDayBtn = document.getElementById("nextDayBtn");
+
+  const guideModal = document.getElementById("guideModal");
+  const openEmbedGuideBtn = document.getElementById("openEmbedGuideBtn");
+  const closeGuideModal = document.getElementById("closeGuideModal");
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function statusLabel(status) {
+    if (status === "confirmado") return "Confirmado";
+    if (status === "reclamado") return "Reclamado";
+    if (status === "informado") return "Informado";
+    return "Registrado";
+  }
+
+  function filterCase(c) {
+    const matchesStatus = state.statusFilter === "all" || c.status === state.statusFilter;
+    if (!matchesStatus) return false;
+    if (!state.search) return true;
+    const q = state.search.toLowerCase();
+    const haystack = [c.org, c.summary, ...(c.tags || [])].join(" ").toLowerCase();
+    return haystack.includes(q);
+  }
+
+  function notifyParentHeight() {
+    try {
+      const height = document.documentElement.scrollHeight;
+      window.parent.postMessage({ type: "xtk-hackviento-resize", height: height }, "*");
+    } catch (_) {
+      // Ignorar si no está embebido
+    }
+  }
+
+  function renderCalendar() {
+    // Modo compacto vs completo
+    appEl.classList.toggle("is-compact", state.compactMode);
+    modeFullBtn.classList.toggle("active", !state.compactMode);
+    modeFullBtn.setAttribute("aria-selected", String(!state.compactMode));
+    modeCompactBtn.classList.toggle("active", state.compactMode);
+    modeCompactBtn.setAttribute("aria-selected", String(state.compactMode));
+
+    // Calcular totales reales del dataset cargado
+    let openedDaysCount = 0;
+    let totalCasesCount = 0;
+    state.calendar.days.forEach(d => {
+      if (d.cases.length > 0) {
+        openedDaysCount++;
+        totalCasesCount += d.cases.length;
+      }
+    });
+    headerStatsBadge.textContent = `${openedDaysCount} ABIERTOS · ${totalCasesCount} CASOS`;
+    lastUpdatedText.textContent = `Actualizado: ${state.calendar.updatedAt} · Idea original @adri_sin_an`;
+
+    // Renderizar tira de portada (últimos 6 días con actividad)
+    const activeDays = state.calendar.days.filter(d => d.cases.length > 0);
+    const recentSix = activeDays.slice(-6).reverse();
+    portadaRowEl.innerHTML = recentSix.map(d => {
+      const names = d.cases.map(c => c.org).join(", ");
+      return `
+        <button type="button" class="portada-day-card" data-day="${d.day}">
+          <div class="portada-day-top">
+            <span class="portada-day-num">${d.day} dic</span>
+            <span class="chip chip-count">${d.cases.length} ${d.cases.length === 1 ? "CASO" : "CASOS"}</span>
+          </div>
+          <div class="portada-day-names">${escapeHtml(names)}</div>
+        </button>
+      `;
+    }).join("");
+
+    // Renderizar cuadrícula completa (1 de diciembre de 2026 cae en Martes -> 1 hueco el Lunes)
+    const isFiltering = Boolean(state.search) || state.statusFilter !== "all";
+    let anyMatch = false;
+
+    // Hueco inicial del lunes 30 nov
+    let html = `<div class="day-offset" aria-hidden="true"></div>`;
+
+    state.calendar.days.forEach(d => {
+      const matchingCases = d.cases.filter(filterCase);
+      const isLocked = d.cases.length === 0;
+      const hasMatches = matchingCases.length > 0;
+      if (hasMatches) anyMatch = true;
+
+      const dimmedClass = isFiltering && !hasMatches ? "is-dimmed" : "";
+      const lockedClass = isLocked ? "is-locked" : "";
+      const weekendClass = d.isWeekend ? "weekend" : "";
+
+      // Insignia superior derecha fiel al diseño de Hackviento
+      let topBadgesHtml = "";
+      if (isLocked) {
+        topBadgesHtml = `<span class="chip chip-pending">SIN CASOS AÚN</span>`;
+      } else if (d.cases.length === 1) {
+        const single = d.cases[0];
+        topBadgesHtml = `<span class="chip chip-${escapeHtml(single.status)}">${escapeHtml(statusLabel(single.status))}</span>`;
+        if (single.intl) {
+          topBadgesHtml += `<span class="chip chip-int">INT</span>`;
+        }
+      } else {
+        const shownCount = isFiltering ? matchingCases.length : d.cases.length;
+        topBadgesHtml = `<span class="chip chip-count">${shownCount} ${shownCount === 1 ? "CASO" : "CASOS"}</span>`;
+      }
+
+      // Cuerpo de la tarjeta
+      let bodyHtml = "";
+      if (isLocked) {
+        const special24 = d.day === 24;
+        bodyHtml = `
+          <div class="locked-center">
+            <span class="locked-bow" aria-hidden="true">${special24 ? "🎅" : "🎀"}</span>
+            <span class="locked-title">${special24 ? "¿Qué nos traerá Papá Noel?" : "Por abrir"}</span>
+            <span class="locked-sub">Próximo parte</span>
+          </div>
+        `;
+      } else {
+        const listToRender = isFiltering && matchingCases.length > 0 ? matchingCases : d.cases;
+        if (listToRender.length === 1 && d.cases.length === 1) {
+          const item = listToRender[0];
+          bodyHtml = `
+            <div class="single-case-feature">
+              <div class="single-case-logo" style="background:${escapeHtml(item.color || "#334155")}">${escapeHtml(item.initials || item.org.slice(0, 2).toUpperCase())}</div>
+              <div>
+                <div class="single-case-name">${escapeHtml(item.org)}</div>
+                <div class="single-case-desc">${escapeHtml(item.summary)}</div>
+              </div>
+            </div>
+          `;
+        } else {
+          const maxVisible = 5;
+          const visibleSlice = listToRender.slice(0, maxVisible);
+          const remaining = listToRender.length - visibleSlice.length;
+
+          bodyHtml = `<div class="day-cases">` + visibleSlice.map(item => `
+            <div class="case-mini-item">
+              <span class="case-mini-avatar" style="background:${escapeHtml(item.color || "#334155")}">${escapeHtml(item.initials || item.org.slice(0, 2).toUpperCase())}</span>
+              <span class="case-mini-text">
+                <span class="case-mini-org">${escapeHtml(item.org)}</span>
+                <span class="case-mini-sub">${escapeHtml(item.summary)}</span>
+              </span>
+            </div>
+          `).join("") + (remaining > 0 ? `<div class="more-cases-tag">+ ${remaining} más (abrir ventana)</div>` : "") + `</div>`;
+        }
+      }
+
+      html += `
+        <button type="button" class="day-door ${weekendClass} ${lockedClass} ${dimmedClass}" data-day="${d.day}" aria-label="Día ${d.day} de diciembre: ${d.cases.length} casos">
+          <div class="day-top">
+            <span class="day-number">${d.day}</span>
+            <span class="day-badges">${topBadgesHtml}</span>
+          </div>
+          ${bodyHtml}
+        </button>
+      `;
+    });
+
+    gridEl.innerHTML = html;
+    emptyFilterState.classList.toggle("visible", isFiltering && !anyMatch);
+
+    notifyParentHeight();
+  }
+
+  function openDayDetail(dayNum) {
+    const dayObj = state.calendar.days.find(d => d.day === Number(dayNum));
+    if (!dayObj) return;
+
+    state.activeModalDay = dayObj.day;
+    dayModalKicker.textContent = `${dayObj.weekday.toUpperCase()}, ${dayObj.day} DE DICIEMBRE DE 2026`;
+
+    if (dayObj.cases.length === 0) {
+      dayModalTitle.textContent = `Ventana ${dayObj.day}: Sin incidentes publicados aún`;
+      dayModalBody.innerHTML = `
+        <div class="incident-card">
+          <p class="incident-summary">
+            Todavía no se han registrado brechas verificadas para el día ${dayObj.day} de diciembre en el feed conectado.
+            Cuando el conector detecte nuevas entradas en <strong>brechas.es</strong> para esta fecha, la ventanita se abrirá automáticamente.
+          </p>
+        </div>
+      `;
+    } else {
+      dayModalTitle.textContent = `${dayObj.cases.length} ${dayObj.cases.length === 1 ? "incidente detectado" : "incidentes detectados"}`;
+      dayModalBody.innerHTML = dayObj.cases.map(c => {
+        const tagsHtml = (c.tags || []).map(t => `<span class="data-tag">${escapeHtml(t)}</span>`).join("");
+        const fichaHref = c.url || "https://brechas.es/";
+        return `
+          <article class="incident-card">
+            <div class="incident-card-top">
+              <div class="incident-org-wrap">
+                <span class="incident-avatar" style="background:${escapeHtml(c.color || "#334155")}">${escapeHtml(c.initials || c.org.slice(0, 2).toUpperCase())}</span>
+                <span class="incident-org">${escapeHtml(c.org)}</span>
+              </div>
+              <div class="day-badges">
+                <span class="chip chip-${escapeHtml(c.status)}">${escapeHtml(statusLabel(c.status))}</span>
+                ${c.intl ? `<span class="chip chip-int">INT</span>` : ""}
+              </div>
+            </div>
+            <p class="incident-summary">${escapeHtml(c.summary)}</p>
+            <div class="incident-meta-row">
+              <div class="incident-data-tags">${tagsHtml}</div>
+              <a class="incident-link" href="${escapeHtml(fichaHref)}" target="_blank" rel="noopener">Ver en brechas.es &nearr;</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    prevDayBtn.disabled = dayObj.day <= 1;
+    nextDayBtn.disabled = dayObj.day >= 31;
+    dayModal.classList.add("open");
+  }
+
+  async function syncWithFeed() {
+    syncDot.classList.add("syncing");
+    syncLabel.textContent = "Sincronizando...";
+
+    if (!FEED_JSON_URL) {
+      setTimeout(() => {
+        syncDot.classList.remove("syncing");
+        syncLabel.textContent = "Snapshot 22 dic activo";
+      }, 350);
+      return;
+    }
+
+    try {
+      const response = await fetch(FEED_JSON_URL, { cache: "no-store" });
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const remoteData = await response.json();
+      state.calendar = normalizeCalendarData(remoteData);
+      renderCalendar();
+      syncLabel.textContent = "Feed sincronizado";
+    } catch (_) {
+      syncLabel.textContent = "Respaldo local activo";
+    } finally {
+      syncDot.classList.remove("syncing");
+    }
+  }
+
+  // Eventos de delegación para abrir días (tanto en calendario completo como en tira de portada)
+  appEl.addEventListener("click", function(e) {
+    const doorBtn = e.target.closest("[data-day]");
+    if (doorBtn) {
+      openDayDetail(Number(doorBtn.getAttribute("data-day")));
+    }
+  });
+
+  // Búsqueda en vivo
+  searchInput.addEventListener("input", function(e) {
+    state.search = e.target.value.trim();
+    renderCalendar();
+  });
+
+  // Filtros de estado
+  filterButtons.forEach(btn => {
+    btn.addEventListener("click", function() {
+      filterButtons.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.statusFilter = btn.getAttribute("data-filter");
+      renderCalendar();
+    });
+  });
+
+  resetFiltersBtn.addEventListener("click", function() {
+    state.search = "";
+    state.statusFilter = "all";
+    searchInput.value = "";
+    filterButtons.forEach(b => b.classList.toggle("active", b.getAttribute("data-filter") === "all"));
+    renderCalendar();
+  });
+
+  // Cambio de modo Artículo vs Portada
+  modeFullBtn.addEventListener("click", function() {
+    state.compactMode = false;
+    renderCalendar();
+  });
+
+  modeCompactBtn.addEventListener("click", function() {
+    state.compactMode = true;
+    renderCalendar();
+  });
+
+  expandFromPortadaBtn.addEventListener("click", function() {
+    state.compactMode = false;
+    renderCalendar();
+  });
+
+  syncBtn.addEventListener("click", syncWithFeed);
+
+  // Navegación dentro del modal de día
+  prevDayBtn.addEventListener("click", function() {
+    if (state.activeModalDay > 1) openDayDetail(state.activeModalDay - 1);
+  });
+
+  nextDayBtn.addEventListener("click", function() {
+    if (state.activeModalDay < 31) openDayDetail(state.activeModalDay + 1);
+  });
+
+  closeDayModal.addEventListener("click", function() {
+    dayModal.classList.remove("open");
+  });
+
+  openEmbedGuideBtn.addEventListener("click", function() {
+    guideModal.classList.add("open");
+  });
+
+  closeGuideModal.addEventListener("click", function() {
+    guideModal.classList.remove("open");
+  });
+
+  // Cerrar modales al hacer clic fuera o pulsar Escape
+  [dayModal, guideModal].forEach(modal => {
+    modal.addEventListener("click", function(e) {
+      if (e.target === modal) modal.classList.remove("open");
+    });
+  });
+
+  document.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") {
+      dayModal.classList.remove("open");
+      guideModal.classList.remove("open");
+    } else if (dayModal.classList.contains("open")) {
+      if (e.key === "ArrowLeft" && state.activeModalDay > 1) openDayDetail(state.activeModalDay - 1);
+      if (e.key === "ArrowRight" && state.activeModalDay < 31) openDayDetail(state.activeModalDay + 1);
+    }
+  });
+
+  window.addEventListener("resize", notifyParentHeight);
+
+  // Inicialización
+  renderCalendar();
+  if (FEED_JSON_URL) {
+    syncWithFeed();
+  }
+})();
+</script>
+</body>
+</html>
