@@ -1167,7 +1167,6 @@
 
 <div class="hackviento-shell" id="hackvientoApp">
   <div class="calendar-sheet">
-    <!-- Cabecera -->
     <header class="hv-header">
       <div class="hv-title-block">
         <div class="hv-eyebrow-row">
@@ -1175,7 +1174,7 @@
             <span class="hv-eyebrow-dot"></span>
             ESPECIAL CIBERSEGURIDAD · ESPAÑA
           </span>
-          <span class="hv-inline-kpi" id="headerStatsInline">22 ABIERTOS · 82 CASOS</span>
+          <span class="hv-inline-kpi" id="headerStatsInline">Cargando...</span>
         </div>
         <h1 class="hv-title">
           CALENDARIO DE HACKVIENTO
@@ -1192,11 +1191,10 @@
           <div class="hv-badge-month">DICIEMBRE</div>
           <div class="hv-badge-year">2026</div>
         </div>
-        <div class="hv-badge-stats" id="headerStatsBadge">22 ABIERTOS · 82 CASOS</div>
+        <div class="hv-badge-stats" id="headerStatsBadge">Cargando...</div>
       </div>
     </header>
 
-    <!-- Barra de búsqueda y filtros (solo en vista completa) -->
     <div class="hv-toolbar">
       <div class="hv-toolbar-top">
         <div class="hv-search-group">
@@ -1230,7 +1228,6 @@
       </div>
     </div>
 
-    <!-- Vista compacta para Portada de Xataka -->
     <section class="portada-strip" aria-label="Resumen reciente de ciberataques">
       <div class="mini-advent-bar" id="miniAdventBar" aria-label="Acceso rápido del 1 al 31 de diciembre"></div>
       <div class="portada-strip-header">
@@ -1240,7 +1237,6 @@
       <div class="portada-days-row" id="portadaRow"></div>
     </section>
 
-    <!-- Calendario completo (1 a 31 de diciembre) -->
     <div class="calendar-full-area">
       <div class="weekdays-row" aria-hidden="true">
         <span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span class="weekend">D</span>
@@ -1252,7 +1248,6 @@
       </div>
     </div>
 
-    <!-- Pie editorial -->
     <footer class="hv-footer">
       <div class="hv-legend">
         <span class="legend-item"><span class="dot dot-confirmado"></span>Confirmado</span>
@@ -1260,12 +1255,11 @@
         <span class="legend-item"><span class="dot dot-informado"></span>Informado</span>
         <span class="legend-item"><span class="dot dot-int"></span>INT = Internacional con impacto en España</span>
       </div>
-      <span id="lastUpdatedText">Actualizado: 22 dic 2026 · Idea original @adri_sin_an</span>
+      <span id="lastUpdatedText">Actualizado: 23 dic 2026 · Idea original @adri_sin_an</span>
     </footer>
   </div>
 </div>
 
-<!-- Modal de Detalle de Día -->
 <div class="modal-backdrop" id="dayModal" role="dialog" aria-modal="true" aria-labelledby="dayModalTitle">
   <div class="modal-panel">
     <div class="modal-header">
@@ -1333,7 +1327,7 @@
       });
     }
     return {
-      updatedAt: (raw && raw.updatedAt) || "22 dic 2026",
+      updatedAt: (raw && raw.updatedAt) || "23 dic 2026",
       days: fullDays
     };
   }
@@ -1610,29 +1604,31 @@
   }
 
   async function loadData() {
+    // 1. Cargar enlaces manuales de Xataka de forma aislada (si falla, no rompe el calendario)
     try {
-      const [feedRes, linksRes] = await Promise.allSettled([
-        fetch(FEED_JSON_URL, { cache: "no-store" }),
-        fetch(XATAKA_LINKS_URL, { cache: "no-store" })
-      ]);
-
-      if (linksRes.status === "fulfilled" && linksRes.value.ok) {
-        const rawLinks = await linksRes.value.json();
+      const linksRes = await fetch(XATAKA_LINKS_URL, { cache: "no-store" });
+      if (linksRes.ok) {
+        const rawLinks = await linksRes.json();
         state.manualLinks = Object.entries(rawLinks)
           .filter(([, url]) => typeof url === "string" && url.trim().startsWith("http"))
           .map(([k, url]) => ({ normKey: normalizeText(k), url: url.trim() }))
           .filter(entry => entry.normKey.length >= 2);
       }
-
-      if (feedRes.status === "fulfilled" && feedRes.value.ok) {
-        const remoteData = await feedRes.value.json();
-        state.calendar = normalizeCalendarData(remoteData);
-      }
-    } catch (_) {
-      // Mantener estructura vacía segura si falla la red
-    } finally {
-      renderCalendar();
+    } catch (err) {
+      console.warn("Aviso cargando xataka-links.json:", err);
     }
+
+    // 2. Cargar datos principales del calendario
+    try {
+      const feedRes = await fetch(FEED_JSON_URL, { cache: "no-store" });
+      if (!feedRes.ok) throw new Error("HTTP " + feedRes.status);
+      const remoteData = await feedRes.json();
+      state.calendar = normalizeCalendarData(remoteData);
+    } catch (err) {
+      console.error("Error cargando el feed del calendario:", err);
+    }
+
+    renderCalendar();
   }
 
   appEl.addEventListener("click", function(e) {
