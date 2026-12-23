@@ -1391,6 +1391,18 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Extracción de datos de aficionados de LaLiga y de varios clubes",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "EEXTRACCIÓN",
+          "url": "https://brechas.es/brecha/laliga-2026-11-23/",
+          "summary": "LaLiga · riesgo alto. Correo, DNI y teléfono. Aviso del 23 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
