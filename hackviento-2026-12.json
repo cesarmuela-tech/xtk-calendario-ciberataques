@@ -186,7 +186,8 @@
           "tags": [
             "20 M reclamados",
             "Contratos"
-          ]
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/endesa-empezo-2026-ciberataque-va-a-cerrar-acceso-no-autorizado-nombre-telefono-dni-robados"
         },
         {
           "org": "IONOS",
@@ -1400,6 +1401,60 @@
           "initials": "EEXTRACCIÓN",
           "url": "https://brechas.es/brecha/laliga-2026-11-23/",
           "summary": "LaLiga · riesgo alto. Correo, DNI y teléfono. Aviso del 23 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "weekday": "Jueves",
+      "cases": [
+        {
+          "org": "Descarga de datos de clientes del mayorista de videovigilancia Visiotech",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/visiotech-2026-12-23/",
+          "summary": "Visiotech · riesgo alto. DNI, cuenta y contraseña. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a la tienda de electrónica Pixmania con datos de clientes",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/pixmania-2026-12-23/",
+          "summary": "Pixmania · riesgo medio. Nombre, correo y teléfono. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a Avanza, la concesionaria del autobús urbano de Zaragoza",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/avanzazaragoza-2026-12-21/",
+          "summary": "Avanza Zaragoza · riesgo medio. Datos afectados sin confirmar. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a documentos de clientes de la gestoría en línea Finutive",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/finutive-2026-11-13/",
+          "summary": "Finutive · riesgo alto. Documentos y certificado digital. Aviso del 13 de noviembre de 2026.",
           "tags": [
             "Registro brechas.es"
           ]
