@@ -1952,6 +1952,54 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Robo de datos de clientes en el sistema de equipaje extraviado de Iberia",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/iberia-2026-12-24/",
+          "summary": "Iberia · riesgo medio. Contacto, vuelo y dirección. Aviso del 24 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de clientes de Dogfy Diet, la marca de comida para perros",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/dogfydiet-2026-12-24/",
+          "summary": "Dogfy Diet · riesgo medio. Nombre, contacto y dirección. Aviso del 24 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque al banco de cordón umbilical Sevibe Cells con datos de clientes",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/sevibe-2026-12-24/",
+          "summary": "Sevibe Cells · riesgo medio. Identificación y contacto. Aviso del 24 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de tarjetas de clientes de la agencia de viajes Destinia",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/destinia-2026-11-18/",
+          "summary": "Destinia · riesgo muy alto. Tarjeta, caducidad y CVV. Aviso del 18 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
