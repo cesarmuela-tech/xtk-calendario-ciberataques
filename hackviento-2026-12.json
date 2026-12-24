@@ -2000,6 +2000,18 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Datos de reservas de R2 Hotels, usados para estafar por WhatsApp",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "DDATOS",
+          "url": "https://brechas.es/brecha/r2hotels-2026-11-30/",
+          "summary": "R2 Hotels · riesgo medio. Contacto y datos de la reserva. Aviso del 30 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
