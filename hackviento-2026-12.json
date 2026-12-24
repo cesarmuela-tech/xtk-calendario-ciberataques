@@ -847,6 +847,66 @@
           "tags": [
             "2.400 registros"
           ]
+        },
+        {
+          "org": "Posible acceso a cuentas de Turespazo, la web de Turismo de Galicia para alojamientos",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/turismogalicia-2026-12-18/",
+          "summary": "Turismo de Galicia · riesgo alto. Correo, usuario y contraseña. Aviso del 18 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Copia de datos de pedidos de la cadena de muebles Mondo Convenienza",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "CCOPIA",
+          "url": "https://brechas.es/brecha/mondoconvenienza-2026-12-15/",
+          "summary": "Mondo Convenienza · riesgo medio. Contacto, direcciones e importe. Aviso del 15 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de pedidos de la tienda de videojuegos xtralife",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/xtralife-2026-12-14/",
+          "summary": "xtralife · riesgo medio. Contacto y datos de envíos. Aviso del 14 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de peso, altura y facturas de usuarios de Yazio",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/yazio-2026-12-02/",
+          "summary": "Yazio · riesgo alto. Peso, altura, perfil y facturas. Aviso del 2 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a facturas y datos de compras de clientes de SNIPES",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/snipes-2026-11-25/",
+          "summary": "SNIPES · riesgo alto. Contacto, direcciones y facturas. Aviso del 25 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     },
@@ -954,6 +1014,152 @@
           "summary": "Notificación por acceso a proveedor Squarepoint con exposición de documentación.",
           "tags": [
             "Proveedor externo"
+          ]
+        },
+        {
+          "org": "Ciberataque a la Diputación de Badajoz, que suspende sus servicios a los ayuntamientos",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/",
+          "summary": "Diputación de Badajoz · riesgo medio. Datos afectados sin confirmar. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque contenido en los sistemas del Ayuntamiento de Murcia",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/",
+          "summary": "Ayuntamiento de Murcia · riesgo medio. Datos afectados sin confirmar. Aviso del 19 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a formularios de contacto de Kutxabank alojados por un proveedor",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/kutxabank-2026-12-21/",
+          "summary": "Kutxabank · riesgo medio. Datos de formularios de contacto. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/kutxabank-caixa-geral-depositos-mayor-banco-portugal-victimas-nuevos-ciberataques"
+        },
+        {
+          "org": "Publicación de datos de perfiles de Moodle de la Universidad de Córdoba",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "PPUBLICACIÓN",
+          "url": "https://brechas.es/brecha/uco-2026-12-21/",
+          "summary": "Universidad de Córdoba · riesgo medio. Nombre y foto de perfil. Aviso del 21 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a la cuenta de La Fábrica en Clientify, usada para enviar correos fraudulentos",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/lafabrica-2026-12-21/",
+          "summary": "La Fábrica · riesgo medio. Contacto y comunicaciones. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a facturas y datos de compras de clientes de Deichmann",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/deichmann-2026-11-24/",
+          "summary": "Deichmann · riesgo alto. Contacto, direcciones y facturas. Aviso del 24 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Descarga de datos de pedidos de clientes de Yepoda a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/yepoda-2026-12-21/",
+          "summary": "Yepoda · riesgo medio. Contacto y pedidos. Aviso del 21 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de pedidos de clientes de Brico Dépôt en el proveedor de sus valoraciones",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/bricodepot-2026-12-21/",
+          "summary": "Brico Dépôt · riesgo alto. Pedidos y posible DNI. Aviso del 21 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a la DGT que deja sin servicio miDGT y la sede electrónica",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/dgt-2026-12-21/",
+          "summary": "Dirección General de Tráfico · riesgo medio. Datos afectados sin confirmar. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ],
+          "xatakaUrl": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan"
+        },
+        {
+          "org": "Acceso a correos y contraseñas protegidas de cuentas de Wizz Air",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/wizzair-2026-12-11/",
+          "summary": "Wizz Air · riesgo alto. Correo y clave protegida. Aviso del 11 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Descarga de datos de pedidos de clientes de Patagonia a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/patagonia-2026-12-19/",
+          "summary": "Patagonia · riesgo medio. Contacto, país y pedidos. Aviso del 19 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de clientes de Rolex, con su DNI y su dirección",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/rolex-2026-12-18/",
+          "summary": "Rolex · riesgo alto. DNI, dirección y contacto. Aviso del 18 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
           ]
         }
       ]
@@ -1155,6 +1361,102 @@
           "initials": "AACCESO",
           "url": "https://brechas.es/brecha/procomobel-2026-12-22/",
           "summary": "Procomobel · riesgo alto. Contacto, pedidos y contraseñas. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a un servidor de Fisersa, la empresa municipal de servicios de Figueres",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/fisersa-2026-12-11/",
+          "summary": "Fisersa · riesgo alto. DNI, dirección y contacto. Aviso del 11 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de compras de clientes de Alpinestars a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/alpinestars-2026-12-22/",
+          "summary": "Alpinestars · riesgo medio. Contacto y compras. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso al proveedor del programa de fidelización de Grosso Napoletano",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/grossonapoletano-2026-11-27/",
+          "summary": "Grosso Napoletano · riesgo bajo. Correo electrónico. Aviso del 27 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Un ransomware cifra los sistemas del Colegio de Arquitectos de la Región de Murcia",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "UUN",
+          "url": "https://brechas.es/brecha/coamu-2026-12-13/",
+          "summary": "Colegio de Arquitectos de la Región de Murcia · riesgo medio. Datos afectados sin confirmar. Aviso del 13 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Descarga de datos de clientes del programa My Rituals",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/rituals-2026-04-22/",
+          "summary": "Rituals · riesgo medio. Contacto, dirección y nacimiento. Aviso del 22 de abril de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso al proveedor de nóminas de Five Guys en España, con datos de su plantilla",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/fiveguys-2026-12-21/",
+          "summary": "Five Guys · riesgo muy alto. Nóminas, bajas y DNI de plantilla. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de clientes de UFD, la distribuidora eléctrica de Naturgy",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/ufd-2026-12-04/",
+          "summary": "UFD · riesgo alto. DNI, dirección y CUPS. Aviso del 4 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a un servidor con recibos de los abonados del agua de Fuerteventura",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/caaf-2026-12-21/",
+          "summary": "Consorcio de Aguas de Fuerteventura · riesgo alto. Documento y cuenta bancaria. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
           "tags": [
             "Registro brechas.es"
           ]
