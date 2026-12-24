@@ -1832,6 +1832,54 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Acceso a datos de socios y clientes de la cooperativa Som Energia",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/somenergia-2026-12-24/",
+          "summary": "Som Energia · riesgo alto. NIF, contacto y contrato. Aviso del 24 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a los contactos comerciales de Fideltour, proveedor de software para hoteles",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/fideltour-2026-12-23/",
+          "summary": "Fideltour · riesgo medio. Contacto profesional. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Brecha en un proveedor de los apartamentos Parque Santiago, en Tenerife",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "BBRECHA",
+          "url": "https://brechas.es/brecha/parquesantiago-2026-12-21/",
+          "summary": "Parque Santiago · riesgo medio. Datos afectados sin confirmar. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de clientes de IKEA a través de Yotpo, sin confirmar en España",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/ikea-2026-12-17/",
+          "summary": "IKEA · riesgo medio. Nombre, correo y opiniones. Aviso del 17 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
