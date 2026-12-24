@@ -1458,6 +1458,78 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Acceso a datos personales de clientes de los gimnasios GOfit",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/gofit-2026-12-22/",
+          "summary": "GOfit · riesgo alto. DNI, domicilio y contacto. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Posible acceso a datos de la cita previa de Castell-Platja d'Aro",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/platjadaro-2026-12-21/",
+          "summary": "Ayuntamiento de Castell-Platja d'Aro · riesgo medio. Contacto y datos de la cita. Aviso del 21 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso al nombre y el DNI de clientes de Aquaservice",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/aquaservice-2026-12-18/",
+          "summary": "Aquaservice · riesgo alto. Nombre y DNI. Aviso del 18 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Posible acceso a datos de usuarios de todostuslibros.com",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/todostuslibros-2026-12-17/",
+          "summary": "Todos Tus Libros · riesgo alto. Contacto, NIF y contraseña cifrada. Aviso del 17 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Posible acceso a documentos de identidad de usuarios de Booking.com",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/booking-2026-12-16/",
+          "summary": "Booking.com · riesgo alto. Documento de identidad y selfi. Aviso del 16 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de la plataforma de clientes de Douglas",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/douglas-2026-12-14/",
+          "summary": "Douglas · riesgo medio. Contacto y perfil de cliente. Aviso del 14 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
