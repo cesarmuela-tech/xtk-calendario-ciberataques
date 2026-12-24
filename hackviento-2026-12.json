@@ -1880,6 +1880,78 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Ciberataque a TropiPay, que verifica la identidad de clientes de otras empresas",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/tropipay-2026-12-23/",
+          "summary": "TropiPay · riesgo medio. Datos de identidad sin detallar. Aviso del 23 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de pedidos de clientes de reMarkable a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/remarkable-2026-12-17/",
+          "summary": "reMarkable · riesgo medio. Nombre, correo y pedidos. Aviso del 17 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de pedidos de clientes de Ledger a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/ledger-2026-12-17/",
+          "summary": "Ledger · riesgo medio. Nombre, correo y pedidos. Aviso del 17 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a las reservas de Blue Sea Hotels a través de Neobookings",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/bluesea-2026-12-24/",
+          "summary": "Blue Sea Hotels · riesgo alto. Reserva y posible DNI. Aviso del 24 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ransomware en la Mancomunidad Centro Sur de Fuerteventura",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "RRANSOMWARE",
+          "url": "https://brechas.es/brecha/mancomunidadcentrosur-2025-12-02/",
+          "summary": "Mancomunidad Centro Sur de Fuerteventura · riesgo alto. Identidad y datos sensibles. Aviso del 2 de diciembre de 2025. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de clientes de IKEA en España a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/ikea-2026-12-17/",
+          "summary": "IKEA · riesgo medio. Nombre, correo y pedido. Aviso del 17 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
