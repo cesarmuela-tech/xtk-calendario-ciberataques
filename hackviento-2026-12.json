@@ -2042,6 +2042,18 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Descarga de datos de clientes de Olistic en un proveedor de su tienda en línea",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/olistic-2026-12-24/",
+          "summary": "Olistic · riesgo medio. Contacto y pedidos. Aviso del 24 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
