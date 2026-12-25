@@ -2104,6 +2104,24 @@
           ]
         }
       ]
+    },
+    {
+      "day": 26,
+      "weekday": "Sábado",
+      "cases": [
+        {
+          "org": "Un ciberataque a GMR Canarias interrumpió la tramitación de licencias de pesca y ayudas rurales",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "UUN",
+          "url": "https://brechas.es/brecha/gmrcanarias-2024-09-20/",
+          "summary": "GMR Canarias · riesgo medio. Datos sin confirmar. Aviso del 20 de septiembre de 2024. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        }
+      ]
     }
   ]
 }
