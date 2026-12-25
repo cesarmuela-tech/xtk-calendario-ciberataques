@@ -2054,6 +2054,54 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Intrusión en los sistemas de ZeroTier, el servicio para crear redes privadas",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "IINTRUSIÓN",
+          "url": "https://brechas.es/brecha/zerotier-2026-12-25/",
+          "summary": "ZeroTier · riesgo alto. Correo, clave cifrada y redes. Aviso del 25 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a los servidores de las webs comerciales de Check-in Scan",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/checkinscan-2026-12-25/",
+          "summary": "Check-in Scan · riesgo medio. Nombre, correo y teléfono. Aviso del 25 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Descarga de datos de cuentas de Shelly Cloud, la nube de los dispositivos Shelly",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/shelly-2026-12-18/",
+          "summary": "Shelly · riesgo alto. Correo, clave cifrada y dispositivos. Aviso del 18 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de contratos y nóminas de empleados de la tecnológica Hiberus",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/hiberus-2023-06-12/",
+          "summary": "Hiberus · riesgo alto. Contratos y nóminas de plantilla. Aviso del 12 de junio de 2023.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
