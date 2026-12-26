@@ -2408,6 +2408,30 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "IINCIDENTE",
+          "url": "https://brechas.es/brecha/blackboard-2026-12-26/",
+          "summary": "Blackboard · riesgo medio. Acceso a datos sin confirmar. Aviso del 26 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "IINTRUSIÓN",
+          "url": "https://brechas.es/brecha/videoedicion-2026-12-20/",
+          "summary": "videoedicion.org · riesgo alto. Posible correo y clave cifrada. Aviso del 20 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
