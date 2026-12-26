@@ -2384,6 +2384,30 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Acceso no autorizado a la web del Ayuntamiento de Adeje",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/adeje-2026-01-21/",
+          "summary": "Ayuntamiento de Adeje · riesgo medio. Sin datos de vecinos afectados. Aviso del 21 de enero de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ataque de ransomware al Ayuntamiento de Telde",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "AATAQUE",
+          "url": "https://brechas.es/brecha/telde-2022-05-18/",
+          "summary": "Ayuntamiento de Telde · riesgo medio. Datos sin confirmar. Aviso del 18 de mayo de 2022. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
