@@ -2132,6 +2132,258 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Acceso a los pagos de donantes de Donio a través de un proveedor",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/donio-2026-12-25/",
+          "summary": "Donio · riesgo medio. Correo, donaciones y parte de la tarjeta. Aviso del 25 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a la web de L’Olivera con posible acceso a datos de clientes",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/olivera-2026-12-22/",
+          "summary": "L'Olivera · riesgo medio. Posibles datos de clientes de la tienda. Aviso del 22 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de datos de clientes de Scicon Sports a través de un proveedor",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/scicon-2026-12-22/",
+          "summary": "Scicon Sports · riesgo medio. Contacto e importe de las compras. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Código malicioso en la web del Ayuntamiento de Vélez-Málaga",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "CCÓDIGO",
+          "url": "https://brechas.es/brecha/velezmalaga-2026-12-21/",
+          "summary": "Ayuntamiento de Vélez-Málaga · riesgo medio. Riesgo para quien visitó la web. Aviso del 21 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ataque de ransomware a la bodega Casa Rojo, que se negó a pagar",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AATAQUE",
+          "url": "https://brechas.es/brecha/casarojo-2026-12-13/",
+          "summary": "Casa Rojo · riesgo medio. Amenaza de difundir datos de clientes. Aviso del 13 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a información interna de DHL desde dos cuentas de su plantilla",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/dhl-2026-12-10/",
+          "summary": "DHL · riesgo medio. Datos de empleados y clientes de empresa. Aviso del 10 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de empleados, consumidores y socios de Nestlé",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/nestle-2026-12-10/",
+          "summary": "Nestlé · riesgo medio. Contacto y cargo de más de un millón de cuentas. Aviso del 10 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a TUSGSAL, la matriz de las ambulancias de Direxis",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/tusgsal-2026-12-07/",
+          "summary": "TUSGSAL (Direxis) · riesgo medio. Datos afectados sin confirmar. Aviso del 7 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Qilin dice haber atacado a Crue, que no lo ha confirmado",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "QQILIN",
+          "url": "https://brechas.es/brecha/crue-2026-12-02/",
+          "summary": "Crue Universidades Españolas · riesgo medio. Reivindicación sin confirmar. Aviso del 2 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a cámaras de seguridad de un edificio de Uría Menéndez",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/uria-2026-11-13/",
+          "summary": "Uría Menéndez · riesgo medio. Imágenes de cámaras de seguridad. Aviso del 13 de noviembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a Salvamento Marítimo con posible acceso a datos personales",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/salvamentomaritimo-2026-11-10/",
+          "summary": "Salvamento Marítimo · riesgo medio. Posibles datos de identidad y contacto. Aviso del 10 de noviembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a la Universitat de Barcelona al empezar el curso",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/ub-2026-09-01/",
+          "summary": "Universitat de Barcelona · riesgo medio. Sin datos afectados detectados. Aviso del 1 de septiembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a la Universidad de Alicante, que desconectó sus servicios",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/ua-2026-07-06/",
+          "summary": "Universidad de Alicante · riesgo medio. Sin fuga de datos, según la universidad. Aviso del 6 de julio de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ataque de ransomware a una filial de Indra",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AATAQUE",
+          "url": "https://brechas.es/brecha/indra-2026-07-01/",
+          "summary": "Indra · riesgo medio. Datos afectados sin confirmar. Aviso del 1 de julio de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ataque a un equipo de investigación de la Universitat de València",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AATAQUE",
+          "url": "https://brechas.es/brecha/uv-2026-05-25/",
+          "summary": "Universitat de València · riesgo medio. Archivos de un equipo de investigación. Aviso del 25 de mayo de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Filtración de datos antiguos de Umiles, empresa española de drones",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "FFILTRACIÓN",
+          "url": "https://brechas.es/brecha/umiles-2026-04-21/",
+          "summary": "Umiles · riesgo medio. Datos de 2019 sin detallar. Aviso del 21 de abril de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ataque de ransomware a la Autoridad Portuaria de Vigo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AATAQUE",
+          "url": "https://brechas.es/brecha/puertovigo-2026-03-24/",
+          "summary": "Autoridad Portuaria de Vigo · riesgo medio. Datos afectados sin confirmar. Aviso del 24 de marzo de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Robo de archivos de Neinver, que gestiona los centros The Style Outlets",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "RROBO",
+          "url": "https://brechas.es/brecha/neinver-2026-03-11/",
+          "summary": "Neinver (The Style Outlets) · riesgo muy alto. DNI, contacto y salud por accidentes. Aviso del 11 de marzo de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "El Ayuntamiento de Béjar investiga una posible filtración de datos",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "EEL",
+          "url": "https://brechas.es/brecha/bejar-2025-11-20/",
+          "summary": "Ayuntamiento de Béjar · riesgo medio. Filtración sin confirmar. Aviso del 20 de noviembre de 2025. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a la cuenta de Orange en RIPE que dejó sin internet a sus clientes",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/orange-2024-01-03/",
+          "summary": "Orange · riesgo medio. Sin datos de clientes afectados. Aviso del 3 de enero de 2024.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ataque de ransomware que paró los trámites del Ayuntamiento de Sevilla",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AATAQUE",
+          "url": "https://brechas.es/brecha/sevilla-2023-09-05/",
+          "summary": "Ayuntamiento de Sevilla · riesgo medio. Sin indicios de acceso a datos. Aviso del 5 de septiembre de 2023.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
