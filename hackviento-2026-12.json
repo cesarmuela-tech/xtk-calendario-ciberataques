@@ -2435,6 +2435,72 @@
           ]
         }
       ]
+    },
+    {
+      "day": 27,
+      "weekday": "Domingo",
+      "cases": [
+        {
+          "org": "Descarga de datos de clientes de Beneste Hoteles a través de Fideltour",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/beneste-2026-12-27/",
+          "summary": "Beneste Hoteles · riesgo alto. Documento de identidad y contacto. Aviso del 27 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Posible acceso a datos y palabras clave de clientes de ADT",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/adt-2026-12-27/",
+          "summary": "ADT España · riesgo alto. Dirección y claves de la alarma. Aviso del 27 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Brecha en un proveedor de reservas de Barceló",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "BBRECHA",
+          "url": "https://brechas.es/brecha/barcelo-2026-12-26/",
+          "summary": "Barceló Hotel Group · riesgo medio. Identificación y contacto. Aviso del 26 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Descarga de datos de clientes de Hornby y Electrotren a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/hornby-2026-12-26/",
+          "summary": "Hornby Hobbies · riesgo medio. Nombre, correo y pedidos. Aviso del 26 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Incidente de seguridad en Blackboard, el campus virtual de varias universidades",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "IINCIDENTE",
+          "url": "https://brechas.es/brecha/blackboard-2026-12-26/",
+          "summary": "Blackboard · riesgo medio. Acceso a datos sin confirmar. Aviso del 26 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        }
+      ]
     }
   ]
 }
