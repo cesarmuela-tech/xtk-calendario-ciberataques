@@ -2500,6 +2500,18 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Acceso no autorizado a Blackboard, el campus virtual de varias universidades",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/blackboard-2026-12-26/",
+          "summary": "Blackboard · riesgo medio. Acceso a datos de algunos centros. Aviso del 26 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
