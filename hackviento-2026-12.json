@@ -2514,6 +2514,36 @@
           ]
         }
       ]
+    },
+    {
+      "day": 28,
+      "weekday": "Lunes",
+      "cases": [
+        {
+          "org": "Acceso a datos personales de clientes de On That Ass, la marca de ropa interior",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/onthatass-2026-12-24/",
+          "summary": "On That Ass · riesgo medio. Datos personales sin concretar. Aviso del 24 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a la base de datos de clientes de Housfy, con su DNI",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/housfy-2025-07-06/",
+          "summary": "Housfy · riesgo alto. DNI, nombre y contacto. Aviso del 6 de julio de 2025.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        }
+      ]
     }
   ]
 }
