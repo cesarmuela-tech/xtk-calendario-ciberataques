@@ -2578,6 +2578,30 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Intrusión en Elestio con acceso a servidores de sus clientes",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "IINTRUSIÓN",
+          "url": "https://brechas.es/brecha/elestio-2026-12-28/",
+          "summary": "Elestio · riesgo alto. Contacto, facturación y claves. Aviso del 28 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Copia de datos de clientes de la tienda TDTprofesional",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "CCOPIA",
+          "url": "https://brechas.es/brecha/tdtprofesional-2026-12-28/",
+          "summary": "TDTprofesional · riesgo alto. NIF, contraseña y pedidos. Aviso del 28 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
