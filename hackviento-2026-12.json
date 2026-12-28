@@ -2542,6 +2542,42 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Posible acceso a datos de clientes de Fnac España a través de su web",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/fnac-2026-12-28/",
+          "summary": "Fnac · riesgo medio. Nombre, correo y número de socio. Aviso del 28 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Copia de datos de familias de los comedores escolares de Ecoarrels",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "CCOPIA",
+          "url": "https://brechas.es/brecha/ecoarrels-2026-12-24/",
+          "summary": "Ecoarrels · riesgo muy alto. Datos bancarios y de salud. Aviso del 24 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de veterinarios en una antigua web de su Consell en Cataluña",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/ccvc-2026-12-24/",
+          "summary": "Consell de Col·legis Veterinaris de Catalunya · riesgo alto. NIF, cuenta bancaria y contacto. Aviso del 24 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
