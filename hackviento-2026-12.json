@@ -2614,6 +2614,42 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Código malicioso en la antigua tienda en línea de Newskill",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "CCÓDIGO",
+          "url": "https://brechas.es/brecha/newskill-2026-12-28/",
+          "summary": "Newskill · riesgo alto. Contraseña, DNI y contacto. Aviso del 28 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de empresas que usan Freshdesk",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/freshdesk-2026-12-23/",
+          "summary": "Freshdesk · riesgo alto. Credenciales y consultas. Aviso del 23 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a las reservas de la agencia de viajes Exoticca",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/exoticca-2026-12-14/",
+          "summary": "Exoticca · riesgo medio. Nombre y datos de la reserva. Aviso del 14 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
