@@ -2602,6 +2602,18 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Posible exposición de datos de proveedores de Alstom",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/alstom-2026-12-28/",
+          "summary": "Alstom · riesgo alto. NIF, contacto, IBAN y facturas. Aviso del 28 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
