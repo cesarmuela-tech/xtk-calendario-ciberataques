@@ -2512,6 +2512,18 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Intrusión en el foro videoedicion.org, sin robo de datos confirmado",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#15803d",
+          "initials": "IINTRUSIÓN",
+          "url": "https://brechas.es/brecha/videoedicion-2026-12-20/",
+          "summary": "videoedicion.org · riesgo alto. Posible correo y clave cifrada. Aviso del 20 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     },
