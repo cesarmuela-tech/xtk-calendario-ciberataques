@@ -2728,6 +2728,66 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Posible robo de datos de FundingBox, gestora de ayudas europeas para empresas emergentes",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/fundingbox-2026-12-28/",
+          "summary": "FundingBox · riesgo alto. Identificación fiscal, IBAN y contacto. Aviso del 28 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de suscriptores de Kiosko y Más, la plataforma de prensa digital",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/kioskoymas-2026-12-29/",
+          "summary": "Kiosko y Más · riesgo alto. Contacto, dirección y NIF. Aviso del 29 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a reservas de varias aerolíneas en los sistemas de Amadeus",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/amadeus-2026-10-30/",
+          "summary": "Amadeus · riesgo alto. Reservas de avión y algún pasaporte. Aviso del 30 de octubre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a reservas de hoteles en iHotelier, la plataforma de Amadeus",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/amadeus-2026-12-29/",
+          "summary": "Amadeus · riesgo medio. Reservas de hotel y contacto. Aviso del 29 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Filtración de 13,5 millones de cuentas de la editorial McGraw Hill",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "FFILTRACIÓN",
+          "url": "https://brechas.es/brecha/mcgrawhill-2026-04-16/",
+          "summary": "McGraw Hill · riesgo medio. Correo y otros datos de contacto. Aviso del 16 de abril de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
