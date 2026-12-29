@@ -2885,6 +2885,18 @@
             "Registro brechas.es"
           ],
           "xatakaUrl": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif"
+        },
+        {
+          "org": "Ciberataque al Colegio de Abogados de Valencia, con el alcance por confirmar",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/icav-2026-12-29/",
+          "summary": "Colegio de Abogados de Valencia · riesgo alto. Posibles certificados de antecedentes. Aviso del 29 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
