@@ -3119,6 +3119,96 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Posible acceso a datos de reservas de Atrápalo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/atrapalo-2026-12-25/",
+          "summary": "Atrápalo · riesgo medio. Datos afectados sin confirmar. Aviso del 25 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso no autorizado a Hotelinking, proveedor de tecnología para hoteles",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/hotelinking-2026-12-30/",
+          "summary": "Hotelinking · riesgo medio. Datos afectados sin confirmar. Aviso del 30 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a sistemas de Yunbit, un programa de gestión para empresas",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/yunbit-2026-12-14/",
+          "summary": "Yunbit · riesgo medio. Datos afectados sin confirmar. Aviso del 14 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ransomware en un servidor del Colegio de Farmacéuticos de la Región de Murcia",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "RRANSOMWARE",
+          "url": "https://brechas.es/brecha/cofrm-2026-12-22/",
+          "summary": "Colegio de Farmacéuticos de la Región de Murcia · riesgo alto. Número de DNI. Aviso del 22 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Código malicioso en la web de la correduría de seguros AMV",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "CCÓDIGO",
+          "url": "https://brechas.es/brecha/amv-2026-12-25/",
+          "summary": "AMV · riesgo alto. DNI, IBAN y claves del área de cliente. Aviso del 25 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 31,
+      "weekday": "Jueves",
+      "cases": [
+        {
+          "org": "Pagos desviados a una página falsa en la tienda online Gameria",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "PPAGOS",
+          "url": "https://brechas.es/brecha/gameria-2026-12-30/",
+          "summary": "Gameria · riesgo muy alto. Tarjeta, contraseña y contacto. Aviso del 30 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a Fénix, el sistema de licencias de la Federación Española de Fútbol",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/rfef-2026-12-30/",
+          "summary": "Real Federación Española de Fútbol · riesgo medio. Datos afectados sin confirmar. Aviso del 30 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
