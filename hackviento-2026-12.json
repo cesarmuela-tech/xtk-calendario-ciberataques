@@ -2951,6 +2951,66 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Copia de datos de clientes de Suomalainen Kirjakauppa a través de Yotpo",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#dc2626",
+          "initials": "CCOPIA",
+          "url": "https://brechas.es/brecha/suomalainen-2026-12-15/",
+          "summary": "Suomalainen Kirjakauppa · riesgo medio. Nombre, correo y teléfono. Aviso del 15 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de usuarios de Linktree en su proveedor Intercom",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/linktree-2026-12-27/",
+          "summary": "Linktree · riesgo medio. Contacto y datos de la cuenta. Aviso del 27 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a la nube de Timón Hotel, un programa de gestión para hoteles",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/timonhotel-2026-12-30/",
+          "summary": "Timón Hotel · riesgo medio. Datos afectados sin confirmar. Aviso del 30 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Copia de datos de clientes y pagos de Metricool",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "CCOPIA",
+          "url": "https://brechas.es/brecha/metricool-2026-12-30/",
+          "summary": "Metricool · riesgo alto. NIF, contacto y pagos. Aviso del 30 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a las reservas de Avantio, un programa de alquiler vacacional",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/avantio-2026-10-11/",
+          "summary": "Avantio · riesgo medio. Contacto y reservas. Aviso del 11 de octubre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
