@@ -3209,6 +3209,30 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Descarga de datos de abonados del Villarreal CF",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#7e22ce",
+          "initials": "DDESCARGA",
+          "url": "https://brechas.es/brecha/villarreal-2026-12-31/",
+          "summary": "Villarreal CF · riesgo alto. IBAN, PIN de abonado y contacto. Aviso del 31 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Posible copia de datos de clientes de los cines Odeon Multicines",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "PPOSIBLE",
+          "url": "https://brechas.es/brecha/odeonmulticines-2026-12-30/",
+          "summary": "Odeon Multicines · riesgo alto. Contacto, compras y NIF de facturas. Aviso del 30 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
