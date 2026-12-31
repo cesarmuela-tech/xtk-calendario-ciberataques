@@ -3281,6 +3281,54 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Acceso a datos de compras de clientes de Desigual",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#334155",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/desigual-2026-12-31/",
+          "summary": "Desigual · riesgo medio. Nombre, dirección y compras. Aviso del 31 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a cuentas de socios de Synergym probando contraseñas",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0284c7",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/synergym-2026-12-31/",
+          "summary": "Synergym · riesgo alto. DNI y contacto de socios. Aviso del 31 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Acceso a datos de trabajadores en Skello, un programa de turnos",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/skello-2026-12-31/",
+          "summary": "Skello · riesgo alto. IBAN, Seguridad Social y claves. Aviso del 31 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a una aplicación interna de Farmaciasdirect",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/farmaciasdirect-2026-12-31/",
+          "summary": "Farmaciasdirect · riesgo alto. NIF, dirección y contacto. Aviso del 31 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     }
