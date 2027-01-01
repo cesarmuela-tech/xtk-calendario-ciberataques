@@ -1,5 +1,5 @@
 {
-  "updatedAt": "31 dic 2026",
+  "updatedAt": "1 ene 2027",
   "year": 2026,
   "month": 12,
   "days": [
@@ -2897,6 +2897,18 @@
           "tags": [
             "Registro brechas.es"
           ]
+        },
+        {
+          "org": "Acceso a los servidores del Colegio de Abogados de Valencia",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#ea580c",
+          "initials": "AACCESO",
+          "url": "https://brechas.es/brecha/icav-2026-12-29/",
+          "summary": "Colegio de Abogados de Valencia · riesgo alto. DNI, cuenta y antecedentes penales. Aviso del 29 de diciembre de 2026. Alcance por confirmar.",
+          "tags": [
+            "Registro brechas.es"
+          ]
         }
       ]
     },
@@ -3176,6 +3188,30 @@
           "initials": "CCÓDIGO",
           "url": "https://brechas.es/brecha/amv-2026-12-25/",
           "summary": "AMV · riesgo alto. DNI, IBAN y claves del área de cliente. Aviso del 25 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Pagos desviados a una página falsa en la tienda online Gameria",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#0d9488",
+          "initials": "PPAGOS",
+          "url": "https://brechas.es/brecha/gameria-2026-12-30/",
+          "summary": "Gameria · riesgo muy alto. Tarjeta, contraseña y contacto. Aviso del 30 de diciembre de 2026.",
+          "tags": [
+            "Registro brechas.es"
+          ]
+        },
+        {
+          "org": "Ciberataque a Fénix, el sistema de licencias de la Federación Española de Fútbol",
+          "status": "confirmado",
+          "intl": false,
+          "color": "#1d4ed8",
+          "initials": "CCIBERATAQUE",
+          "url": "https://brechas.es/brecha/rfef-2026-12-30/",
+          "summary": "Real Federación Española de Fútbol · riesgo medio. Datos afectados sin confirmar. Aviso del 30 de diciembre de 2026. Alcance por confirmar.",
           "tags": [
             "Registro brechas.es"
           ]
